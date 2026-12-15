@@ -1,0 +1,23 @@
+{
+  "raw_matches_rows": 9,
+  "raw_deliveries_rows": 735,
+  "anomalies": {
+    "duplicate_matches_removed": 0,
+    "legacy_team_names_normalized": 5,
+    "missing_balls_or_runs_quarantined": 1,
+    "negative_runs_quarantined": 1,
+    "orphan_deliveries_quarantined": 0,
+    "exact_duplicate_deliveries_removed": 1,
+    "super_over_deliveries_flagged": 1
+  },
+  "clean_matches_rows": 9,
+  "clean_deliveries_rows": 732,
+  "quarantined_deliveries_rows": 2,
+  "total_clean_runs_excl_super_over": 1093,
+  "distinct_players": 26,
+  "distinct_seasons": [
+    2022,
+    2023,
+    2024
+  ]
+}

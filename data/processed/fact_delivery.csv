@@ -1,0 +1,733 @@
+delivery_id,match_id,season,inning,over,ball,batting_team,bowling_team,batter,bowler,non_striker,batsman_runs,extra_runs,total_runs,extras_type,is_wicket,player_dismissed,dismissal_kind,fielder,is_super_over,is_legal_batter_ball,is_legal_bowler_ball,bowler_runs_conceded
+1,1304047,2022,1,1,1,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,1,1,wides,0,,,,0,0,0,1
+2,1304047,2022,1,1,2,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,1,1,2,noballs,0,,,,0,1,0,2
+3,1304047,2022,1,1,3,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,4,0,4,none,0,,,,0,1,1,4
+4,1304047,2022,1,1,4,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,2,0,2,none,0,,,,0,1,1,2
+5,1304047,2022,1,1,5,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,6,0,6,none,0,,,,0,1,1,6
+6,1304047,2022,1,1,6,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+7,1304047,2022,1,2,1,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,6,0,6,none,0,,,,0,1,1,6
+8,1304047,2022,1,2,2,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+9,1304047,2022,1,2,3,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+10,1304047,2022,1,2,4,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,1,0,1,none,0,,,,0,1,1,1
+11,1304047,2022,1,2,5,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,6,0,6,none,0,,,,0,1,1,6
+12,1304047,2022,1,2,6,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+13,1304047,2022,1,3,1,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+14,1304047,2022,1,3,2,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+15,1304047,2022,1,3,3,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,4,0,4,none,0,,,,0,1,1,4
+16,1304047,2022,1,3,4,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+17,1304047,2022,1,3,5,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,6,0,6,none,0,,,,0,1,1,6
+18,1304047,2022,1,3,6,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+19,1304047,2022,1,4,1,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,4,0,4,none,0,,,,0,1,1,4
+20,1304047,2022,1,4,2,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+21,1304047,2022,1,4,3,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+22,1304047,2022,1,4,4,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+23,1304047,2022,1,4,5,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,6,0,6,none,0,,,,0,1,1,6
+24,1304047,2022,1,4,6,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+25,1304047,2022,1,5,1,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+26,1304047,2022,1,5,2,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+27,1304047,2022,1,5,3,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,4,0,4,none,0,,,,0,1,1,4
+28,1304047,2022,1,5,4,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+29,1304047,2022,1,5,5,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,6,0,6,none,0,,,,0,1,1,6
+30,1304047,2022,1,5,6,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+31,1304047,2022,1,6,1,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,4,0,4,none,0,,,,0,1,1,4
+32,1304047,2022,1,6,2,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+33,1304047,2022,1,6,3,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+34,1304047,2022,1,6,4,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+35,1304047,2022,1,6,5,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,4,0,4,none,0,,,,0,1,1,4
+36,1304047,2022,1,6,6,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+37,1304047,2022,1,7,1,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+38,1304047,2022,1,7,2,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+39,1304047,2022,1,7,3,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+40,1304047,2022,1,7,4,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+41,1304047,2022,1,7,5,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+42,1304047,2022,1,7,6,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+43,1304047,2022,1,8,1,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+44,1304047,2022,1,8,2,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+45,1304047,2022,1,8,3,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+46,1304047,2022,1,8,4,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+47,1304047,2022,1,8,5,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+48,1304047,2022,1,9,1,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,4,0,4,none,0,,,,0,1,1,4
+49,1304047,2022,1,9,2,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,1,0,1,none,0,,,,0,1,1,1
+50,1304047,2022,1,9,3,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,6,0,6,none,0,,,,0,1,1,6
+51,1304047,2022,1,9,4,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,0,0,0,none,0,,,,0,1,1,0
+52,1304047,2022,1,9,5,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,5,0,5,none,0,,,,0,1,1,5
+53,1304047,2022,1,9,6,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,0,0,0,none,0,,,,0,1,1,0
+54,1304047,2022,1,10,1,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,0,0,0,none,0,,,,0,1,1,0
+55,1304047,2022,1,10,2,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,0,0,0,none,0,,,,0,1,1,0
+56,1304047,2022,1,10,3,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,6,0,6,none,0,,,,0,1,1,6
+57,1304047,2022,1,10,4,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,0,0,0,none,0,,,,0,1,1,0
+58,1304047,2022,1,10,5,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,0,0,0,none,0,,,,0,1,1,0
+59,1304047,2022,1,10,6,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,0,0,0,none,0,,,,0,1,1,0
+60,1304047,2022,1,11,1,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,4,0,4,none,0,,,,0,1,1,4
+61,1304047,2022,1,11,2,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,0,0,0,none,0,,,,0,1,1,0
+62,1304047,2022,1,11,3,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,6,0,6,none,0,,,,0,1,1,6
+63,1304047,2022,1,11,4,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,0,0,0,none,0,,,,0,1,1,0
+64,1304047,2022,1,11,5,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,4,0,4,none,0,,,,0,1,1,4
+65,1304047,2022,1,11,6,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,0,0,0,none,0,,,,0,1,1,0
+66,1304047,2022,1,12,1,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,0,0,0,none,0,,,,0,1,1,0
+67,1304047,2022,1,12,2,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,0,0,0,none,0,,,,0,1,1,0
+68,1304047,2022,1,12,3,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,4,0,4,none,0,,,,0,1,1,4
+69,1304047,2022,1,12,4,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,0,0,0,none,0,,,,0,1,1,0
+70,1304047,2022,1,12,5,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,0,0,0,none,0,,,,0,1,1,0
+71,1304047,2022,1,12,6,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,0,0,0,none,0,,,,0,1,1,0
+72,1304047,2022,1,13,1,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,0,0,0,none,0,,,,0,1,1,0
+73,1304047,2022,1,13,2,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,0,0,0,none,0,,,,0,1,1,0
+74,1304047,2022,1,13,3,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,0,0,0,none,0,,,,0,1,1,0
+75,1304047,2022,1,13,4,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,0,0,0,none,0,,,,0,1,1,0
+76,1304047,2022,1,13,5,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,0,0,0,none,0,,,,0,1,1,0
+77,1304047,2022,1,13,6,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,V Kohli,0,0,0,none,1,F du Plessis,caught,RG Sharma,0,1,1,0
+78,1304047,2022,2,1,1,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,4,0,4,none,0,,,,0,1,1,4
+79,1304047,2022,2,1,2,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,2,0,2,none,0,,,,0,1,1,2
+80,1304047,2022,2,1,3,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,6,0,6,none,0,,,,0,1,1,6
+81,1304047,2022,2,1,4,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+82,1304047,2022,2,1,5,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,5,0,5,none,0,,,,0,1,1,5
+83,1304047,2022,2,1,6,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+84,1304047,2022,2,2,1,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+85,1304047,2022,2,2,2,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,1,0,1,none,0,,,,0,1,1,1
+86,1304047,2022,2,2,3,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,6,0,6,none,0,,,,0,1,1,6
+87,1304047,2022,2,2,4,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+88,1304047,2022,2,2,5,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+89,1304047,2022,2,2,6,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+90,1304047,2022,2,3,1,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,4,0,4,none,0,,,,0,1,1,4
+91,1304047,2022,2,3,2,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+92,1304047,2022,2,3,3,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,6,0,6,none,0,,,,0,1,1,6
+93,1304047,2022,2,3,4,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+94,1304047,2022,2,3,5,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,4,0,4,none,0,,,,0,1,1,4
+95,1304047,2022,2,3,6,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+96,1304047,2022,2,4,1,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+97,1304047,2022,2,4,2,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+98,1304047,2022,2,4,3,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,6,0,6,none,0,,,,0,1,1,6
+99,1304047,2022,2,4,4,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+100,1304047,2022,2,4,5,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+101,1304047,2022,2,4,6,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+102,1304047,2022,2,5,1,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,4,0,4,none,0,,,,0,1,1,4
+103,1304047,2022,2,5,2,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+104,1304047,2022,2,5,3,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+105,1304047,2022,2,5,4,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+106,1304047,2022,2,5,5,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,4,0,4,none,0,,,,0,1,1,4
+107,1304047,2022,2,5,6,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+108,1304047,2022,2,6,1,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+109,1304047,2022,2,6,2,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+110,1304047,2022,2,6,3,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+111,1304047,2022,2,6,4,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+112,1304047,2022,2,6,5,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+113,1304047,2022,2,6,6,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,Ishan Kishan,0,0,0,none,1,RG Sharma,bowled,,0,1,1,0
+114,1304047,2022,2,7,1,Mumbai Indians,Royal Challengers Bengaluru,Ishan Kishan,Mohammed Siraj,RG Sharma,4,0,4,none,0,,,,0,1,1,4
+115,1304047,2022,2,7,2,Mumbai Indians,Royal Challengers Bengaluru,Ishan Kishan,Mohammed Siraj,RG Sharma,1,0,1,none,0,,,,0,1,1,1
+116,1304047,2022,2,7,3,Mumbai Indians,Royal Challengers Bengaluru,Ishan Kishan,Mohammed Siraj,RG Sharma,6,0,6,none,0,,,,0,1,1,6
+117,1304047,2022,2,7,4,Mumbai Indians,Royal Challengers Bengaluru,Ishan Kishan,Mohammed Siraj,RG Sharma,0,0,0,none,0,,,,0,1,1,0
+118,1304047,2022,2,7,5,Mumbai Indians,Royal Challengers Bengaluru,Ishan Kishan,Mohammed Siraj,RG Sharma,5,0,5,none,0,,,,0,1,1,5
+119,1304047,2022,2,7,6,Mumbai Indians,Royal Challengers Bengaluru,Ishan Kishan,Mohammed Siraj,RG Sharma,0,0,0,none,0,,,,0,1,1,0
+120,1304047,2022,2,8,1,Mumbai Indians,Royal Challengers Bengaluru,Ishan Kishan,Mohammed Siraj,RG Sharma,0,0,0,none,0,,,,0,1,1,0
+121,1304047,2022,2,8,2,Mumbai Indians,Royal Challengers Bengaluru,Ishan Kishan,Mohammed Siraj,RG Sharma,0,0,0,none,0,,,,0,1,1,0
+122,1304047,2022,2,8,3,Mumbai Indians,Royal Challengers Bengaluru,Ishan Kishan,Mohammed Siraj,RG Sharma,6,0,6,none,0,,,,0,1,1,6
+123,1304047,2022,2,8,4,Mumbai Indians,Royal Challengers Bengaluru,Ishan Kishan,Mohammed Siraj,RG Sharma,0,0,0,none,0,,,,0,1,1,0
+124,1304047,2022,2,8,5,Mumbai Indians,Royal Challengers Bengaluru,Ishan Kishan,Mohammed Siraj,RG Sharma,0,0,0,none,0,,,,0,1,1,0
+125,1304047,2022,2,8,6,Mumbai Indians,Royal Challengers Bengaluru,Ishan Kishan,Mohammed Siraj,RG Sharma,0,0,0,none,0,,,,0,1,1,0
+126,1304047,2022,2,9,1,Mumbai Indians,Royal Challengers Bengaluru,Ishan Kishan,Mohammed Siraj,RG Sharma,4,0,4,none,0,,,,0,1,1,4
+127,1304047,2022,2,9,2,Mumbai Indians,Royal Challengers Bengaluru,Ishan Kishan,Mohammed Siraj,RG Sharma,0,0,0,none,0,,,,0,1,1,0
+128,1304047,2022,2,9,3,Mumbai Indians,Royal Challengers Bengaluru,Ishan Kishan,Mohammed Siraj,RG Sharma,0,0,0,none,0,,,,0,1,1,0
+129,1304047,2022,2,9,4,Mumbai Indians,Royal Challengers Bengaluru,Ishan Kishan,Mohammed Siraj,RG Sharma,0,0,0,none,0,,,,0,1,1,0
+130,1304047,2022,2,9,5,Mumbai Indians,Royal Challengers Bengaluru,Ishan Kishan,Mohammed Siraj,RG Sharma,4,0,4,none,0,,,,0,1,1,4
+131,1304047,2022,2,9,6,Mumbai Indians,Royal Challengers Bengaluru,Ishan Kishan,Mohammed Siraj,RG Sharma,0,0,0,none,0,,,,0,1,1,0
+132,1304047,2022,2,10,1,Mumbai Indians,Royal Challengers Bengaluru,Ishan Kishan,Mohammed Siraj,RG Sharma,0,0,0,none,0,,,,0,1,1,0
+133,1304047,2022,2,10,2,Mumbai Indians,Royal Challengers Bengaluru,Ishan Kishan,Mohammed Siraj,RG Sharma,0,0,0,none,0,,,,0,1,1,0
+134,1304047,2022,2,10,3,Mumbai Indians,Royal Challengers Bengaluru,Ishan Kishan,Mohammed Siraj,RG Sharma,0,0,0,none,0,,,,0,1,1,0
+135,1304047,2022,2,10,4,Mumbai Indians,Royal Challengers Bengaluru,Ishan Kishan,Mohammed Siraj,RG Sharma,0,0,0,none,1,Ishan Kishan,run out,V Kohli,0,1,1,0
+136,1304055,2022,1,1,1,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,4,0,4,none,0,,,,0,1,1,4
+137,1304055,2022,1,1,2,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,2,0,2,none,0,,,,0,1,1,2
+138,1304055,2022,1,1,3,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,6,0,6,none,0,,,,0,1,1,6
+139,1304055,2022,1,1,4,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,0,0,0,none,0,,,,0,1,1,0
+140,1304055,2022,1,1,5,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,5,0,5,none,0,,,,0,1,1,5
+141,1304055,2022,1,1,6,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,0,0,0,none,0,,,,0,1,1,0
+142,1304055,2022,1,2,1,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,0,0,0,none,0,,,,0,1,1,0
+143,1304055,2022,1,2,2,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,1,0,1,none,0,,,,0,1,1,1
+144,1304055,2022,1,2,3,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,6,0,6,none,0,,,,0,1,1,6
+145,1304055,2022,1,2,4,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,0,0,0,none,0,,,,0,1,1,0
+146,1304055,2022,1,2,5,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,0,0,0,none,0,,,,0,1,1,0
+147,1304055,2022,1,2,6,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,0,0,0,none,0,,,,0,1,1,0
+148,1304055,2022,1,3,1,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,4,0,4,none,0,,,,0,1,1,4
+149,1304055,2022,1,3,2,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,0,0,0,none,0,,,,0,1,1,0
+150,1304055,2022,1,3,3,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,6,0,6,none,0,,,,0,1,1,6
+151,1304055,2022,1,3,4,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,0,0,0,none,0,,,,0,1,1,0
+152,1304055,2022,1,3,5,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,4,0,4,none,0,,,,0,1,1,4
+153,1304055,2022,1,3,6,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,0,0,0,none,0,,,,0,1,1,0
+154,1304055,2022,1,4,1,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,0,0,0,none,0,,,,0,1,1,0
+155,1304055,2022,1,4,2,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,0,0,0,none,0,,,,0,1,1,0
+156,1304055,2022,1,4,3,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,6,0,6,none,0,,,,0,1,1,6
+157,1304055,2022,1,4,4,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,0,0,0,none,0,,,,0,1,1,0
+158,1304055,2022,1,4,5,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,0,0,0,none,0,,,,0,1,1,0
+159,1304055,2022,1,4,6,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,0,0,0,none,0,,,,0,1,1,0
+160,1304055,2022,1,5,1,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,4,0,4,none,0,,,,0,1,1,4
+161,1304055,2022,1,5,2,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,0,0,0,none,0,,,,0,1,1,0
+162,1304055,2022,1,5,3,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,0,0,0,none,0,,,,0,1,1,0
+163,1304055,2022,1,5,4,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,0,0,0,none,0,,,,0,1,1,0
+164,1304055,2022,1,5,5,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,4,0,4,none,0,,,,0,1,1,4
+165,1304055,2022,1,5,6,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,0,0,0,none,0,,,,0,1,1,0
+166,1304055,2022,1,6,1,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,0,0,0,none,0,,,,0,1,1,0
+167,1304055,2022,1,6,2,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,0,0,0,none,0,,,,0,1,1,0
+168,1304055,2022,1,6,3,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,0,0,0,none,0,,,,0,1,1,0
+169,1304055,2022,1,6,4,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,0,0,0,none,0,,,,0,1,1,0
+170,1304055,2022,1,6,5,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,0,0,0,none,0,,,,0,1,1,0
+171,1304055,2022,1,6,6,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,0,0,0,none,0,,,,0,1,1,0
+172,1304055,2022,1,7,1,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,0,0,0,none,0,,,,0,1,1,0
+173,1304055,2022,1,7,2,Chennai Super Kings,Gujarat Titans,RD Gaikwad,Rashid Khan,DP Conway,0,0,0,none,1,RD Gaikwad,lbw,,0,1,1,0
+174,1304055,2022,1,15,1,Chennai Super Kings,Gujarat Titans,MS Dhoni,Rashid Khan,RA Jadeja,4,0,4,none,0,,,,0,1,1,4
+175,1304055,2022,1,15,2,Chennai Super Kings,Gujarat Titans,MS Dhoni,Rashid Khan,RA Jadeja,2,0,2,none,0,,,,0,1,1,2
+176,1304055,2022,1,15,3,Chennai Super Kings,Gujarat Titans,MS Dhoni,Rashid Khan,RA Jadeja,6,0,6,none,0,,,,0,1,1,6
+177,1304055,2022,1,15,4,Chennai Super Kings,Gujarat Titans,MS Dhoni,Rashid Khan,RA Jadeja,0,0,0,none,0,,,,0,1,1,0
+178,1304055,2022,1,15,5,Chennai Super Kings,Gujarat Titans,MS Dhoni,Rashid Khan,RA Jadeja,5,0,5,none,0,,,,0,1,1,5
+179,1304055,2022,1,15,6,Chennai Super Kings,Gujarat Titans,MS Dhoni,Rashid Khan,RA Jadeja,0,0,0,none,0,,,,0,1,1,0
+180,1304055,2022,1,16,1,Chennai Super Kings,Gujarat Titans,MS Dhoni,Rashid Khan,RA Jadeja,0,0,0,none,0,,,,0,1,1,0
+181,1304055,2022,1,16,2,Chennai Super Kings,Gujarat Titans,MS Dhoni,Rashid Khan,RA Jadeja,1,0,1,none,0,,,,0,1,1,1
+182,1304055,2022,1,16,3,Chennai Super Kings,Gujarat Titans,MS Dhoni,Rashid Khan,RA Jadeja,6,0,6,none,0,,,,0,1,1,6
+183,1304055,2022,1,16,4,Chennai Super Kings,Gujarat Titans,MS Dhoni,Rashid Khan,RA Jadeja,0,0,0,none,0,,,,0,1,1,0
+184,1304055,2022,1,16,5,Chennai Super Kings,Gujarat Titans,MS Dhoni,Rashid Khan,RA Jadeja,0,0,0,none,0,,,,0,1,1,0
+185,1304055,2022,1,16,6,Chennai Super Kings,Gujarat Titans,MS Dhoni,Rashid Khan,RA Jadeja,0,0,0,none,0,,,,0,1,1,0
+186,1304055,2022,1,17,1,Chennai Super Kings,Gujarat Titans,MS Dhoni,Rashid Khan,RA Jadeja,4,0,4,none,0,,,,0,1,1,4
+187,1304055,2022,1,17,2,Chennai Super Kings,Gujarat Titans,MS Dhoni,Rashid Khan,RA Jadeja,0,0,0,none,0,,,,0,1,1,0
+188,1304055,2022,1,17,3,Chennai Super Kings,Gujarat Titans,MS Dhoni,Rashid Khan,RA Jadeja,6,0,6,none,0,,,,0,1,1,6
+189,1304055,2022,1,17,4,Chennai Super Kings,Gujarat Titans,MS Dhoni,Rashid Khan,RA Jadeja,0,0,0,none,0,,,,0,1,1,0
+190,1304055,2022,1,17,5,Chennai Super Kings,Gujarat Titans,MS Dhoni,Rashid Khan,RA Jadeja,4,0,4,none,0,,,,0,1,1,4
+191,1304055,2022,1,17,6,Chennai Super Kings,Gujarat Titans,MS Dhoni,Rashid Khan,RA Jadeja,0,0,0,none,0,,,,0,1,1,0
+192,1304055,2022,1,18,1,Chennai Super Kings,Gujarat Titans,MS Dhoni,Rashid Khan,RA Jadeja,0,0,0,none,0,,,,0,1,1,0
+193,1304055,2022,1,18,2,Chennai Super Kings,Gujarat Titans,MS Dhoni,Rashid Khan,RA Jadeja,0,0,0,none,0,,,,0,1,1,0
+194,1304055,2022,1,18,3,Chennai Super Kings,Gujarat Titans,MS Dhoni,Rashid Khan,RA Jadeja,4,0,4,none,0,,,,0,1,1,4
+195,1304055,2022,1,18,4,Chennai Super Kings,Gujarat Titans,MS Dhoni,Rashid Khan,RA Jadeja,0,0,0,none,0,,,,0,1,1,0
+196,1304055,2022,1,18,5,Chennai Super Kings,Gujarat Titans,MS Dhoni,Rashid Khan,RA Jadeja,0,0,0,none,0,,,,0,1,1,0
+197,1304055,2022,1,18,6,Chennai Super Kings,Gujarat Titans,MS Dhoni,Rashid Khan,RA Jadeja,0,0,0,none,0,,,,0,1,1,0
+198,1304055,2022,2,17,1,Gujarat Titans,Chennai Super Kings,R Tewatia,RA Jadeja,HH Pandya,4,0,4,none,0,,,,0,1,1,4
+199,1304055,2022,2,17,2,Gujarat Titans,Chennai Super Kings,R Tewatia,RA Jadeja,HH Pandya,2,0,2,none,0,,,,0,1,1,2
+200,1304055,2022,2,17,3,Gujarat Titans,Chennai Super Kings,R Tewatia,RA Jadeja,HH Pandya,6,0,6,none,0,,,,0,1,1,6
+201,1304055,2022,2,17,4,Gujarat Titans,Chennai Super Kings,R Tewatia,RA Jadeja,HH Pandya,0,0,0,none,0,,,,0,1,1,0
+202,1304055,2022,2,17,5,Gujarat Titans,Chennai Super Kings,R Tewatia,RA Jadeja,HH Pandya,5,0,5,none,0,,,,0,1,1,5
+203,1304055,2022,2,17,6,Gujarat Titans,Chennai Super Kings,R Tewatia,RA Jadeja,HH Pandya,0,0,0,none,0,,,,0,1,1,0
+204,1304055,2022,2,18,1,Gujarat Titans,Chennai Super Kings,R Tewatia,RA Jadeja,HH Pandya,0,0,0,none,0,,,,0,1,1,0
+205,1304055,2022,2,18,2,Gujarat Titans,Chennai Super Kings,R Tewatia,RA Jadeja,HH Pandya,1,0,1,none,0,,,,0,1,1,1
+206,1304055,2022,2,18,3,Gujarat Titans,Chennai Super Kings,R Tewatia,RA Jadeja,HH Pandya,0,0,0,none,0,,,,0,1,1,0
+207,1304055,2022,2,18,4,Gujarat Titans,Chennai Super Kings,R Tewatia,RA Jadeja,HH Pandya,0,0,0,none,0,,,,0,1,1,0
+208,1304055,2022,2,1,1,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,4,0,4,none,0,,,,0,1,1,4
+209,1304055,2022,2,1,2,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,2,0,2,none,0,,,,0,1,1,2
+210,1304055,2022,2,1,3,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,6,0,6,none,0,,,,0,1,1,6
+211,1304055,2022,2,1,4,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+212,1304055,2022,2,1,5,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,5,0,5,none,0,,,,0,1,1,5
+213,1304055,2022,2,1,6,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+214,1304055,2022,2,2,1,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+215,1304055,2022,2,2,2,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,1,0,1,none,0,,,,0,1,1,1
+216,1304055,2022,2,2,3,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,6,0,6,none,0,,,,0,1,1,6
+217,1304055,2022,2,2,4,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+218,1304055,2022,2,2,5,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+219,1304055,2022,2,2,6,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+220,1304055,2022,2,3,1,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,4,0,4,none,0,,,,0,1,1,4
+221,1304055,2022,2,3,2,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+222,1304055,2022,2,3,3,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,6,0,6,none,0,,,,0,1,1,6
+223,1304055,2022,2,3,4,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+224,1304055,2022,2,3,5,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,4,0,4,none,0,,,,0,1,1,4
+225,1304055,2022,2,3,6,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+226,1304055,2022,2,4,1,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+227,1304055,2022,2,4,2,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+228,1304055,2022,2,4,3,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,6,0,6,none,0,,,,0,1,1,6
+229,1304055,2022,2,4,4,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+230,1304055,2022,2,4,5,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+231,1304055,2022,2,4,6,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+232,1304055,2022,2,5,1,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,4,0,4,none,0,,,,0,1,1,4
+233,1304055,2022,2,5,2,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+234,1304055,2022,2,5,3,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+235,1304055,2022,2,5,4,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+236,1304055,2022,2,5,5,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+237,1304055,2022,2,5,6,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+238,1304055,2022,2,6,1,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+239,1304055,2022,2,6,2,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+240,1304055,2022,2,6,3,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+241,1304055,2022,2,6,4,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+242,1304055,2022,2,6,5,Gujarat Titans,Chennai Super Kings,Shubman Gill,RA Jadeja,R Tewatia,0,0,0,none,1,Shubman Gill,caught,MS Dhoni,0,1,1,0
+243,1304068,2022,1,3,1,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,GJ Maxwell,4,0,4,none,0,,,,0,1,1,4
+244,1304068,2022,1,3,2,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,GJ Maxwell,1,0,1,none,0,,,,0,1,1,1
+245,1304068,2022,1,3,3,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,GJ Maxwell,6,0,6,none,0,,,,0,1,1,6
+246,1304068,2022,1,3,4,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,GJ Maxwell,0,0,0,none,0,,,,0,1,1,0
+247,1304068,2022,1,3,5,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,GJ Maxwell,5,0,5,none,0,,,,0,1,1,5
+248,1304068,2022,1,3,6,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,GJ Maxwell,0,0,0,none,0,,,,0,1,1,0
+249,1304068,2022,1,4,1,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,GJ Maxwell,0,0,0,none,0,,,,0,1,1,0
+250,1304068,2022,1,4,2,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,GJ Maxwell,0,0,0,none,0,,,,0,1,1,0
+251,1304068,2022,1,4,3,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,GJ Maxwell,6,0,6,none,0,,,,0,1,1,6
+252,1304068,2022,1,4,4,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,GJ Maxwell,0,0,0,none,0,,,,0,1,1,0
+253,1304068,2022,1,4,5,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,GJ Maxwell,0,0,0,none,0,,,,0,1,1,0
+254,1304068,2022,1,4,6,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,GJ Maxwell,0,0,0,none,0,,,,0,1,1,0
+255,1304068,2022,1,5,1,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,GJ Maxwell,4,0,4,none,0,,,,0,1,1,4
+256,1304068,2022,1,5,2,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,GJ Maxwell,0,0,0,none,0,,,,0,1,1,0
+257,1304068,2022,1,5,3,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,GJ Maxwell,6,0,6,none,0,,,,0,1,1,6
+258,1304068,2022,1,5,4,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,GJ Maxwell,0,0,0,none,0,,,,0,1,1,0
+259,1304068,2022,1,5,5,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,GJ Maxwell,4,0,4,none,0,,,,0,1,1,4
+260,1304068,2022,1,5,6,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,GJ Maxwell,0,0,0,none,0,,,,0,1,1,0
+261,1304068,2022,1,6,1,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,GJ Maxwell,0,0,0,none,0,,,,0,1,1,0
+262,1304068,2022,1,6,2,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,GJ Maxwell,0,0,0,none,0,,,,0,1,1,0
+263,1304068,2022,1,6,3,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,GJ Maxwell,0,0,0,none,0,,,,0,1,1,0
+264,1304068,2022,1,6,4,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,GJ Maxwell,0,0,0,none,0,,,,0,1,1,0
+265,1304068,2022,1,6,5,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,GJ Maxwell,0,0,0,none,0,,,,0,1,1,0
+266,1304068,2022,1,6,6,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,GJ Maxwell,0,0,0,none,0,,,,0,1,1,0
+267,1304068,2022,1,7,1,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,GJ Maxwell,0,0,0,none,0,,,,0,1,1,0
+268,1304068,2022,1,7,2,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,GJ Maxwell,0,0,0,none,0,,,,0,1,1,0
+269,1304068,2022,1,7,3,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,GJ Maxwell,0,0,0,none,1,V Kohli,bowled,,0,1,1,0
+270,1304068,2022,2,15,1,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,4,0,4,none,0,,,,0,1,1,4
+271,1304068,2022,2,15,2,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,1,0,1,none,0,,,,0,1,1,1
+272,1304068,2022,2,15,3,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,6,0,6,none,0,,,,0,1,1,6
+273,1304068,2022,2,15,4,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+274,1304068,2022,2,15,5,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,5,0,5,none,0,,,,0,1,1,5
+275,1304068,2022,2,15,6,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+276,1304068,2022,2,16,1,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+277,1304068,2022,2,16,2,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+278,1304068,2022,2,16,3,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,6,0,6,none,0,,,,0,1,1,6
+279,1304068,2022,2,16,4,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+280,1304068,2022,2,16,5,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+281,1304068,2022,2,16,6,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+282,1304068,2022,2,17,1,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,4,0,4,none,0,,,,0,1,1,4
+283,1304068,2022,2,17,2,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+284,1304068,2022,2,17,3,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+285,1304068,2022,1,19,6,Royal Challengers Bengaluru,Gujarat Titans,KD Karthik,Rashid Khan,GJ Maxwell,0,1,1,wides,1,KD Karthik,stumped,WP Saha,0,0,0,1
+286,1359475,2023,1,1,1,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,4,0,4,none,0,,,,0,1,1,4
+287,1359475,2023,1,1,2,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,2,0,2,none,0,,,,0,1,1,2
+288,1359475,2023,1,1,3,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,6,0,6,none,0,,,,0,1,1,6
+289,1359475,2023,1,1,4,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+290,1359475,2023,1,1,5,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,5,0,5,none,0,,,,0,1,1,5
+291,1359475,2023,1,1,6,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+292,1359475,2023,1,2,1,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+293,1359475,2023,1,2,2,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,1,0,1,none,0,,,,0,1,1,1
+294,1359475,2023,1,2,3,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,6,0,6,none,0,,,,0,1,1,6
+295,1359475,2023,1,2,4,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+296,1359475,2023,1,2,5,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+297,1359475,2023,1,2,6,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+298,1359475,2023,1,3,1,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,4,0,4,none,0,,,,0,1,1,4
+299,1359475,2023,1,3,2,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+300,1359475,2023,1,3,3,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,6,0,6,none,0,,,,0,1,1,6
+301,1359475,2023,1,3,4,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+302,1359475,2023,1,3,5,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,4,0,4,none,0,,,,0,1,1,4
+303,1359475,2023,1,3,6,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+304,1359475,2023,1,4,1,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+305,1359475,2023,1,4,2,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+306,1359475,2023,1,4,3,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,6,0,6,none,0,,,,0,1,1,6
+307,1359475,2023,1,4,4,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+308,1359475,2023,1,4,5,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+309,1359475,2023,1,4,6,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+310,1359475,2023,1,5,1,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,4,0,4,none,0,,,,0,1,1,4
+311,1359475,2023,1,5,2,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+312,1359475,2023,1,5,3,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,6,0,6,none,0,,,,0,1,1,6
+313,1359475,2023,1,5,4,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+314,1359475,2023,1,5,5,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,4,0,4,none,0,,,,0,1,1,4
+315,1359475,2023,1,5,6,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+316,1359475,2023,1,6,1,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+317,1359475,2023,1,6,2,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+318,1359475,2023,1,6,3,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,6,0,6,none,0,,,,0,1,1,6
+319,1359475,2023,1,6,4,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+320,1359475,2023,1,6,5,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+321,1359475,2023,1,6,6,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+322,1359475,2023,1,7,1,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,4,0,4,none,0,,,,0,1,1,4
+323,1359475,2023,1,7,2,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+324,1359475,2023,1,7,3,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+325,1359475,2023,1,7,4,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+326,1359475,2023,1,7,5,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+327,1359475,2023,1,7,6,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+328,1359475,2023,1,8,1,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+329,1359475,2023,1,8,2,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,1,RG Sharma,caught,V Kohli,0,1,1,0
+330,1359475,2023,2,1,1,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,1,1,byes,0,,,,0,1,1,0
+331,1359475,2023,2,1,2,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,4,0,4,none,0,,,,0,1,1,4
+332,1359475,2023,2,1,3,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,2,0,2,none,0,,,,0,1,1,2
+333,1359475,2023,2,1,4,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,6,0,6,none,0,,,,0,1,1,6
+334,1359475,2023,2,1,5,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+335,1359475,2023,2,1,6,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,5,0,5,none,0,,,,0,1,1,5
+336,1359475,2023,2,2,1,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+337,1359475,2023,2,2,2,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+338,1359475,2023,2,2,3,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,1,0,1,none,0,,,,0,1,1,1
+339,1359475,2023,2,2,4,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,6,0,6,none,0,,,,0,1,1,6
+340,1359475,2023,2,2,5,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+341,1359475,2023,2,2,6,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+342,1359475,2023,2,3,1,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+343,1359475,2023,2,3,2,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,4,0,4,none,0,,,,0,1,1,4
+344,1359475,2023,2,3,3,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+345,1359475,2023,2,3,4,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,6,0,6,none,0,,,,0,1,1,6
+346,1359475,2023,2,3,5,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+347,1359475,2023,2,3,6,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,4,0,4,none,0,,,,0,1,1,4
+348,1359475,2023,2,4,1,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+349,1359475,2023,2,4,2,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+350,1359475,2023,2,4,3,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+351,1359475,2023,2,4,4,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,6,0,6,none,0,,,,0,1,1,6
+352,1359475,2023,2,4,5,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+353,1359475,2023,2,4,6,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+354,1359475,2023,2,5,1,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+355,1359475,2023,2,5,2,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,4,0,4,none,0,,,,0,1,1,4
+356,1359475,2023,2,5,3,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+357,1359475,2023,2,5,4,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,6,0,6,none,0,,,,0,1,1,6
+358,1359475,2023,2,5,5,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+359,1359475,2023,2,5,6,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,4,0,4,none,0,,,,0,1,1,4
+360,1359475,2023,2,6,1,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+361,1359475,2023,2,6,2,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+362,1359475,2023,2,6,3,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+363,1359475,2023,2,6,4,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,6,0,6,none,0,,,,0,1,1,6
+364,1359475,2023,2,6,5,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+365,1359475,2023,2,6,6,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+366,1359475,2023,2,7,1,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+367,1359475,2023,2,7,2,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,4,0,4,none,0,,,,0,1,1,4
+368,1359475,2023,2,7,3,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+369,1359475,2023,2,7,4,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,6,0,6,none,0,,,,0,1,1,6
+370,1359475,2023,2,7,5,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+371,1359475,2023,2,7,6,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,4,0,4,none,0,,,,0,1,1,4
+372,1359475,2023,2,8,1,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+373,1359475,2023,2,8,2,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+374,1359475,2023,2,8,3,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+375,1359475,2023,2,8,4,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,4,0,4,none,0,,,,0,1,1,4
+376,1359475,2023,2,8,5,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+377,1359475,2023,2,8,6,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+378,1359475,2023,2,9,1,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+379,1359475,2023,2,9,2,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+380,1359475,2023,2,9,3,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+381,1359475,2023,2,9,4,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+382,1359475,2023,2,9,5,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+383,1359475,2023,2,9,6,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+384,1359486,2023,1,1,1,Chennai Super Kings,Mumbai Indians,RD Gaikwad,JJ Bumrah,DP Conway,4,0,4,none,0,,,,0,1,1,4
+385,1359486,2023,1,1,2,Chennai Super Kings,Mumbai Indians,RD Gaikwad,JJ Bumrah,DP Conway,2,0,2,none,0,,,,0,1,1,2
+386,1359486,2023,1,1,3,Chennai Super Kings,Mumbai Indians,RD Gaikwad,JJ Bumrah,DP Conway,6,0,6,none,0,,,,0,1,1,6
+387,1359486,2023,1,1,4,Chennai Super Kings,Mumbai Indians,RD Gaikwad,JJ Bumrah,DP Conway,0,0,0,none,0,,,,0,1,1,0
+388,1359486,2023,1,1,5,Chennai Super Kings,Mumbai Indians,RD Gaikwad,JJ Bumrah,DP Conway,5,0,5,none,0,,,,0,1,1,5
+389,1359486,2023,1,1,6,Chennai Super Kings,Mumbai Indians,RD Gaikwad,JJ Bumrah,DP Conway,0,0,0,none,0,,,,0,1,1,0
+390,1359486,2023,1,2,1,Chennai Super Kings,Mumbai Indians,RD Gaikwad,JJ Bumrah,DP Conway,0,0,0,none,0,,,,0,1,1,0
+391,1359486,2023,1,2,2,Chennai Super Kings,Mumbai Indians,RD Gaikwad,JJ Bumrah,DP Conway,1,0,1,none,0,,,,0,1,1,1
+392,1359486,2023,1,2,3,Chennai Super Kings,Mumbai Indians,RD Gaikwad,JJ Bumrah,DP Conway,4,0,4,none,0,,,,0,1,1,4
+393,1359486,2023,1,2,4,Chennai Super Kings,Mumbai Indians,RD Gaikwad,JJ Bumrah,DP Conway,0,0,0,none,0,,,,0,1,1,0
+394,1359486,2023,1,2,5,Chennai Super Kings,Mumbai Indians,RD Gaikwad,JJ Bumrah,DP Conway,0,0,0,none,0,,,,0,1,1,0
+395,1359486,2023,1,2,6,Chennai Super Kings,Mumbai Indians,RD Gaikwad,JJ Bumrah,DP Conway,0,0,0,none,0,,,,0,1,1,0
+396,1359486,2023,1,3,1,Chennai Super Kings,Mumbai Indians,RD Gaikwad,JJ Bumrah,DP Conway,0,0,0,none,0,,,,0,1,1,0
+397,1359486,2023,1,3,2,Chennai Super Kings,Mumbai Indians,RD Gaikwad,JJ Bumrah,DP Conway,0,0,0,none,0,,,,0,1,1,0
+398,1359486,2023,1,3,3,Chennai Super Kings,Mumbai Indians,RD Gaikwad,JJ Bumrah,DP Conway,0,0,0,none,0,,,,0,1,1,0
+399,1359486,2023,1,3,4,Chennai Super Kings,Mumbai Indians,RD Gaikwad,JJ Bumrah,DP Conway,0,0,0,none,0,,,,0,1,1,0
+400,1359486,2023,1,3,5,Chennai Super Kings,Mumbai Indians,RD Gaikwad,JJ Bumrah,DP Conway,0,0,0,none,0,,,,0,1,1,0
+401,1359486,2023,1,3,6,Chennai Super Kings,Mumbai Indians,RD Gaikwad,JJ Bumrah,DP Conway,0,0,0,none,1,RD Gaikwad,bowled,,0,1,1,0
+402,1359486,2023,1,12,1,Chennai Super Kings,Mumbai Indians,RA Jadeja,JJ Bumrah,MS Dhoni,4,0,4,none,0,,,,0,1,1,4
+403,1359486,2023,1,12,2,Chennai Super Kings,Mumbai Indians,RA Jadeja,JJ Bumrah,MS Dhoni,2,0,2,none,0,,,,0,1,1,2
+404,1359486,2023,1,12,3,Chennai Super Kings,Mumbai Indians,RA Jadeja,JJ Bumrah,MS Dhoni,6,0,6,none,0,,,,0,1,1,6
+405,1359486,2023,1,12,4,Chennai Super Kings,Mumbai Indians,RA Jadeja,JJ Bumrah,MS Dhoni,0,0,0,none,0,,,,0,1,1,0
+406,1359486,2023,1,12,5,Chennai Super Kings,Mumbai Indians,RA Jadeja,JJ Bumrah,MS Dhoni,5,0,5,none,0,,,,0,1,1,5
+407,1359486,2023,1,12,6,Chennai Super Kings,Mumbai Indians,RA Jadeja,JJ Bumrah,MS Dhoni,0,0,0,none,0,,,,0,1,1,0
+408,1359486,2023,1,13,1,Chennai Super Kings,Mumbai Indians,RA Jadeja,JJ Bumrah,MS Dhoni,0,0,0,none,0,,,,0,1,1,0
+409,1359486,2023,1,13,2,Chennai Super Kings,Mumbai Indians,RA Jadeja,JJ Bumrah,MS Dhoni,0,0,0,none,0,,,,0,1,1,0
+410,1359486,2023,1,13,3,Chennai Super Kings,Mumbai Indians,RA Jadeja,JJ Bumrah,MS Dhoni,0,0,0,none,0,,,,0,1,1,0
+411,1359486,2023,1,13,4,Chennai Super Kings,Mumbai Indians,RA Jadeja,JJ Bumrah,MS Dhoni,0,0,0,none,0,,,,0,1,1,0
+412,1359486,2023,1,13,5,Chennai Super Kings,Mumbai Indians,RA Jadeja,JJ Bumrah,MS Dhoni,0,0,0,none,0,,,,0,1,1,0
+413,1359486,2023,1,13,6,Chennai Super Kings,Mumbai Indians,RA Jadeja,JJ Bumrah,MS Dhoni,0,0,0,none,0,,,,0,1,1,0
+414,1359486,2023,1,14,1,Chennai Super Kings,Mumbai Indians,RA Jadeja,JJ Bumrah,MS Dhoni,0,0,0,none,1,RA Jadeja,caught,SA Yadav,0,1,1,0
+415,1359486,2023,1,16,1,Chennai Super Kings,Mumbai Indians,MS Dhoni,JJ Bumrah,S Dube,4,0,4,none,0,,,,0,1,1,4
+416,1359486,2023,1,16,2,Chennai Super Kings,Mumbai Indians,MS Dhoni,JJ Bumrah,S Dube,2,0,2,none,0,,,,0,1,1,2
+417,1359486,2023,1,16,3,Chennai Super Kings,Mumbai Indians,MS Dhoni,JJ Bumrah,S Dube,6,0,6,none,0,,,,0,1,1,6
+418,1359486,2023,1,16,4,Chennai Super Kings,Mumbai Indians,MS Dhoni,JJ Bumrah,S Dube,0,0,0,none,0,,,,0,1,1,0
+419,1359486,2023,1,16,5,Chennai Super Kings,Mumbai Indians,MS Dhoni,JJ Bumrah,S Dube,5,0,5,none,0,,,,0,1,1,5
+420,1359486,2023,1,16,6,Chennai Super Kings,Mumbai Indians,MS Dhoni,JJ Bumrah,S Dube,0,0,0,none,0,,,,0,1,1,0
+421,1359486,2023,1,17,1,Chennai Super Kings,Mumbai Indians,MS Dhoni,JJ Bumrah,S Dube,0,0,0,none,0,,,,0,1,1,0
+422,1359486,2023,1,17,2,Chennai Super Kings,Mumbai Indians,MS Dhoni,JJ Bumrah,S Dube,1,0,1,none,0,,,,0,1,1,1
+423,1359486,2023,1,17,3,Chennai Super Kings,Mumbai Indians,MS Dhoni,JJ Bumrah,S Dube,6,0,6,none,0,,,,0,1,1,6
+424,1359486,2023,1,17,4,Chennai Super Kings,Mumbai Indians,MS Dhoni,JJ Bumrah,S Dube,0,0,0,none,0,,,,0,1,1,0
+425,1359486,2023,1,17,5,Chennai Super Kings,Mumbai Indians,MS Dhoni,JJ Bumrah,S Dube,0,0,0,none,0,,,,0,1,1,0
+426,1359486,2023,1,17,6,Chennai Super Kings,Mumbai Indians,MS Dhoni,JJ Bumrah,S Dube,0,0,0,none,0,,,,0,1,1,0
+427,1359486,2023,1,18,1,Chennai Super Kings,Mumbai Indians,MS Dhoni,JJ Bumrah,S Dube,4,0,4,none,0,,,,0,1,1,4
+428,1359486,2023,1,18,2,Chennai Super Kings,Mumbai Indians,MS Dhoni,JJ Bumrah,S Dube,0,0,0,none,0,,,,0,1,1,0
+429,1359486,2023,1,18,3,Chennai Super Kings,Mumbai Indians,MS Dhoni,JJ Bumrah,S Dube,6,0,6,none,0,,,,0,1,1,6
+430,1359486,2023,1,18,4,Chennai Super Kings,Mumbai Indians,MS Dhoni,JJ Bumrah,S Dube,0,0,0,none,0,,,,0,1,1,0
+431,1359486,2023,1,18,5,Chennai Super Kings,Mumbai Indians,MS Dhoni,JJ Bumrah,S Dube,0,0,0,none,0,,,,0,1,1,0
+432,1359486,2023,1,18,6,Chennai Super Kings,Mumbai Indians,MS Dhoni,JJ Bumrah,S Dube,0,0,0,none,0,,,,0,1,1,0
+433,1359486,2023,2,1,1,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,4,0,4,none,0,,,,0,1,1,4
+434,1359486,2023,2,1,2,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,1,0,1,none,0,,,,0,1,1,1
+435,1359486,2023,2,1,3,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,6,0,6,none,0,,,,0,1,1,6
+436,1359486,2023,2,1,4,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+437,1359486,2023,2,1,5,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,5,0,5,none,0,,,,0,1,1,5
+438,1359486,2023,2,1,6,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+439,1359486,2023,2,2,1,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+440,1359486,2023,2,2,2,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+441,1359486,2023,2,2,3,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,6,0,6,none,0,,,,0,1,1,6
+442,1359486,2023,2,2,4,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+443,1359486,2023,2,2,5,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+444,1359486,2023,2,2,6,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+445,1359486,2023,2,3,1,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,4,0,4,none,0,,,,0,1,1,4
+446,1359486,2023,2,3,2,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+447,1359486,2023,2,3,3,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,6,0,6,none,0,,,,0,1,1,6
+448,1359486,2023,2,3,4,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+449,1359486,2023,2,3,5,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,4,0,4,none,0,,,,0,1,1,4
+450,1359486,2023,2,3,6,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+451,1359486,2023,2,4,1,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+452,1359486,2023,2,4,2,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+453,1359486,2023,2,4,3,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,6,0,6,none,0,,,,0,1,1,6
+454,1359486,2023,2,4,4,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+455,1359486,2023,2,4,5,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+456,1359486,2023,2,4,6,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+457,1359486,2023,2,5,1,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,4,0,4,none,0,,,,0,1,1,4
+458,1359486,2023,2,5,2,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+459,1359486,2023,2,5,3,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+460,1359486,2023,2,5,4,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+461,1359486,2023,2,5,5,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,4,0,4,none,0,,,,0,1,1,4
+462,1359486,2023,2,5,6,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+463,1359486,2023,2,6,1,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+464,1359486,2023,2,6,2,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+465,1359486,2023,2,6,3,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+466,1359486,2023,2,6,4,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+467,1359486,2023,2,6,5,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,0,0,0,none,0,,,,0,1,1,0
+468,1359486,2023,2,6,6,Mumbai Indians,Chennai Super Kings,RG Sharma,RA Jadeja,Ishan Kishan,0,0,0,none,1,RG Sharma,caught,MS Dhoni,0,1,1,0
+469,1359501,2023,1,2,1,Delhi Capitals,Gujarat Titans,DA Warner,Rashid Khan,PP Shaw,4,0,4,none,0,,,,0,1,1,4
+470,1359501,2023,1,2,2,Delhi Capitals,Gujarat Titans,DA Warner,Rashid Khan,PP Shaw,2,0,2,none,0,,,,0,1,1,2
+471,1359501,2023,1,2,3,Delhi Capitals,Gujarat Titans,DA Warner,Rashid Khan,PP Shaw,6,0,6,none,0,,,,0,1,1,6
+472,1359501,2023,1,2,4,Delhi Capitals,Gujarat Titans,DA Warner,Rashid Khan,PP Shaw,0,0,0,none,0,,,,0,1,1,0
+473,1359501,2023,1,2,5,Delhi Capitals,Gujarat Titans,DA Warner,Rashid Khan,PP Shaw,5,0,5,none,0,,,,0,1,1,5
+474,1359501,2023,1,2,6,Delhi Capitals,Gujarat Titans,DA Warner,Rashid Khan,PP Shaw,0,0,0,none,0,,,,0,1,1,0
+475,1359501,2023,1,3,1,Delhi Capitals,Gujarat Titans,DA Warner,Rashid Khan,PP Shaw,0,0,0,none,0,,,,0,1,1,0
+476,1359501,2023,1,3,2,Delhi Capitals,Gujarat Titans,DA Warner,Rashid Khan,PP Shaw,0,0,0,none,0,,,,0,1,1,0
+477,1359501,2023,1,3,3,Delhi Capitals,Gujarat Titans,DA Warner,Rashid Khan,PP Shaw,4,0,4,none,0,,,,0,1,1,4
+478,1359501,2023,1,3,4,Delhi Capitals,Gujarat Titans,DA Warner,Rashid Khan,PP Shaw,0,0,0,none,0,,,,0,1,1,0
+479,1359501,2023,1,3,5,Delhi Capitals,Gujarat Titans,DA Warner,Rashid Khan,PP Shaw,0,0,0,none,0,,,,0,1,1,0
+480,1359501,2023,1,3,6,Delhi Capitals,Gujarat Titans,DA Warner,Rashid Khan,PP Shaw,0,0,0,none,0,,,,0,1,1,0
+481,1359501,2023,1,4,1,Delhi Capitals,Gujarat Titans,DA Warner,Rashid Khan,PP Shaw,0,0,0,none,0,,,,0,1,1,0
+482,1359501,2023,1,4,2,Delhi Capitals,Gujarat Titans,DA Warner,Rashid Khan,PP Shaw,0,0,0,none,0,,,,0,1,1,0
+483,1359501,2023,1,4,3,Delhi Capitals,Gujarat Titans,DA Warner,Rashid Khan,PP Shaw,0,0,0,none,0,,,,0,1,1,0
+484,1359501,2023,1,4,4,Delhi Capitals,Gujarat Titans,DA Warner,Rashid Khan,PP Shaw,0,0,0,none,1,DA Warner,lbw,,0,1,1,0
+485,1359501,2023,1,9,1,Delhi Capitals,Gujarat Titans,RR Pant,Rashid Khan,AR Patel,4,0,4,none,0,,,,0,1,1,4
+486,1359501,2023,1,9,2,Delhi Capitals,Gujarat Titans,RR Pant,Rashid Khan,AR Patel,2,0,2,none,0,,,,0,1,1,2
+487,1359501,2023,1,9,3,Delhi Capitals,Gujarat Titans,RR Pant,Rashid Khan,AR Patel,6,0,6,none,0,,,,0,1,1,6
+488,1359501,2023,1,9,4,Delhi Capitals,Gujarat Titans,RR Pant,Rashid Khan,AR Patel,0,0,0,none,0,,,,0,1,1,0
+489,1359501,2023,1,9,5,Delhi Capitals,Gujarat Titans,RR Pant,Rashid Khan,AR Patel,5,0,5,none,0,,,,0,1,1,5
+490,1359501,2023,1,9,6,Delhi Capitals,Gujarat Titans,RR Pant,Rashid Khan,AR Patel,0,0,0,none,0,,,,0,1,1,0
+491,1359501,2023,1,10,1,Delhi Capitals,Gujarat Titans,RR Pant,Rashid Khan,AR Patel,0,0,0,none,0,,,,0,1,1,0
+492,1359501,2023,1,10,2,Delhi Capitals,Gujarat Titans,RR Pant,Rashid Khan,AR Patel,1,0,1,none,0,,,,0,1,1,1
+493,1359501,2023,1,10,3,Delhi Capitals,Gujarat Titans,RR Pant,Rashid Khan,AR Patel,4,0,4,none,0,,,,0,1,1,4
+494,1359501,2023,1,10,4,Delhi Capitals,Gujarat Titans,RR Pant,Rashid Khan,AR Patel,0,0,0,none,0,,,,0,1,1,0
+495,1359501,2023,1,10,5,Delhi Capitals,Gujarat Titans,RR Pant,Rashid Khan,AR Patel,0,0,0,none,0,,,,0,1,1,0
+496,1359501,2023,1,10,6,Delhi Capitals,Gujarat Titans,RR Pant,Rashid Khan,AR Patel,0,0,0,none,0,,,,0,1,1,0
+497,1359501,2023,1,11,1,Delhi Capitals,Gujarat Titans,RR Pant,Rashid Khan,AR Patel,0,0,0,none,0,,,,0,1,1,0
+498,1359501,2023,1,11,2,Delhi Capitals,Gujarat Titans,RR Pant,Rashid Khan,AR Patel,0,0,0,none,0,,,,0,1,1,0
+499,1359501,2023,1,11,3,Delhi Capitals,Gujarat Titans,RR Pant,Rashid Khan,AR Patel,0,0,0,none,1,RR Pant,bowled,,0,1,1,0
+500,1359501,2023,2,1,1,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,4,0,4,none,0,,,,0,1,1,4
+501,1359501,2023,2,1,2,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,2,0,2,none,0,,,,0,1,1,2
+502,1359501,2023,2,1,3,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,6,0,6,none,0,,,,0,1,1,6
+503,1359501,2023,2,1,4,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+504,1359501,2023,2,1,5,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,5,0,5,none,0,,,,0,1,1,5
+505,1359501,2023,2,1,6,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+506,1359501,2023,2,2,1,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+507,1359501,2023,2,2,2,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,1,0,1,none,0,,,,0,1,1,1
+508,1359501,2023,2,2,3,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,6,0,6,none,0,,,,0,1,1,6
+509,1359501,2023,2,2,4,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+510,1359501,2023,2,2,5,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+511,1359501,2023,2,2,6,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+512,1359501,2023,2,3,1,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,4,0,4,none,0,,,,0,1,1,4
+513,1359501,2023,2,3,2,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+514,1359501,2023,2,3,3,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,6,0,6,none,0,,,,0,1,1,6
+515,1359501,2023,2,3,4,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+516,1359501,2023,2,3,5,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,4,0,4,none,0,,,,0,1,1,4
+517,1359501,2023,2,3,6,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+518,1359501,2023,2,4,1,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+519,1359501,2023,2,4,2,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+520,1359501,2023,2,4,3,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,6,0,6,none,0,,,,0,1,1,6
+521,1359501,2023,2,4,4,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+522,1359501,2023,2,4,5,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+523,1359501,2023,2,4,6,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+524,1359501,2023,2,5,1,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,4,0,4,none,0,,,,0,1,1,4
+525,1359501,2023,2,5,2,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+526,1359501,2023,2,5,3,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,6,0,6,none,0,,,,0,1,1,6
+527,1359501,2023,2,5,4,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+528,1359501,2023,2,5,5,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,4,0,4,none,0,,,,0,1,1,4
+529,1359501,2023,2,5,6,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+530,1359501,2023,2,6,1,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+531,1359501,2023,2,6,2,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+532,1359501,2023,2,6,3,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,6,0,6,none,0,,,,0,1,1,6
+533,1359501,2023,2,6,4,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+534,1359501,2023,2,6,5,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+535,1359501,2023,2,6,6,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+536,1359501,2023,2,7,1,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,4,0,4,none,0,,,,0,1,1,4
+537,1359501,2023,2,7,2,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+538,1359501,2023,2,7,3,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,6,0,6,none,0,,,,0,1,1,6
+539,1359501,2023,2,7,4,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+540,1359501,2023,2,7,5,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,4,0,4,none,0,,,,0,1,1,4
+541,1359501,2023,2,7,6,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+542,1359501,2023,2,8,1,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+543,1359501,2023,2,8,2,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+544,1359501,2023,2,8,3,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,4,0,4,none,0,,,,0,1,1,4
+545,1359501,2023,2,8,4,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+546,1359501,2023,2,8,5,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+547,1359501,2023,2,8,6,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+548,1359501,2023,2,9,1,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,0,,,,0,1,1,0
+549,1359501,2023,2,9,2,Gujarat Titans,Delhi Capitals,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0,0,0,none,1,Shubman Gill,caught,DA Warner,0,1,1,0
+550,1422119,2024,1,1,1,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,4,0,4,none,0,,,,0,1,1,4
+551,1422119,2024,1,1,2,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,2,0,2,none,0,,,,0,1,1,2
+552,1422119,2024,1,1,3,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,6,0,6,none,0,,,,0,1,1,6
+553,1422119,2024,1,1,4,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+554,1422119,2024,1,1,5,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,5,0,5,none,0,,,,0,1,1,5
+555,1422119,2024,1,1,6,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+556,1422119,2024,1,2,1,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+557,1422119,2024,1,2,2,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,1,0,1,none,0,,,,0,1,1,1
+558,1422119,2024,1,2,3,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,6,0,6,none,0,,,,0,1,1,6
+559,1422119,2024,1,2,4,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+560,1422119,2024,1,2,5,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+561,1422119,2024,1,2,6,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+562,1422119,2024,1,3,1,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,4,0,4,none,0,,,,0,1,1,4
+563,1422119,2024,1,3,2,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+564,1422119,2024,1,3,3,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,6,0,6,none,0,,,,0,1,1,6
+565,1422119,2024,1,3,4,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+566,1422119,2024,1,3,5,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,4,0,4,none,0,,,,0,1,1,4
+567,1422119,2024,1,3,6,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+568,1422119,2024,1,4,1,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+569,1422119,2024,1,4,2,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+570,1422119,2024,1,4,3,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,6,0,6,none,0,,,,0,1,1,6
+571,1422119,2024,1,4,4,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+572,1422119,2024,1,4,5,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+573,1422119,2024,1,4,6,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+574,1422119,2024,1,5,1,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,4,0,4,none,0,,,,0,1,1,4
+575,1422119,2024,1,5,2,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+576,1422119,2024,1,5,3,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,6,0,6,none,0,,,,0,1,1,6
+577,1422119,2024,1,5,4,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+578,1422119,2024,1,5,5,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+579,1422119,2024,1,5,6,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+580,1422119,2024,1,6,1,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+581,1422119,2024,1,6,2,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+582,1422119,2024,1,6,3,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+583,1422119,2024,1,6,4,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+584,1422119,2024,1,6,5,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+585,1422119,2024,1,6,6,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+586,1422119,2024,1,7,1,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,0,,,,0,1,1,0
+587,1422119,2024,1,7,2,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,0,0,0,none,1,V Kohli,caught,Ishan Kishan,0,1,1,0
+588,1422119,2024,1,8,1,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,RM Patidar,4,0,4,none,0,,,,0,1,1,4
+589,1422119,2024,1,8,2,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,RM Patidar,2,0,2,none,0,,,,0,1,1,2
+590,1422119,2024,1,8,3,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+591,1422119,2024,1,8,4,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+592,1422119,2024,1,8,5,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,RM Patidar,6,0,6,none,0,,,,0,1,1,6
+593,1422119,2024,1,8,6,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+594,1422119,2024,1,9,1,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+595,1422119,2024,1,9,2,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,RM Patidar,1,0,1,none,0,,,,0,1,1,1
+596,1422119,2024,1,9,3,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+597,1422119,2024,1,9,4,Royal Challengers Bengaluru,Mumbai Indians,F du Plessis,JJ Bumrah,RM Patidar,0,0,0,none,1,F du Plessis,bowled,,0,1,1,0
+598,1422119,2024,1,12,1,Royal Challengers Bengaluru,Mumbai Indians,GJ Maxwell,JJ Bumrah,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+599,1422119,2024,1,12,2,Royal Challengers Bengaluru,Mumbai Indians,GJ Maxwell,JJ Bumrah,RM Patidar,3,0,3,none,0,,,,0,1,1,3
+600,1422119,2024,1,12,3,Royal Challengers Bengaluru,Mumbai Indians,GJ Maxwell,JJ Bumrah,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+601,1422119,2024,1,12,4,Royal Challengers Bengaluru,Mumbai Indians,GJ Maxwell,JJ Bumrah,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+602,1422119,2024,1,12,5,Royal Challengers Bengaluru,Mumbai Indians,GJ Maxwell,JJ Bumrah,RM Patidar,1,0,1,none,0,,,,0,1,1,1
+603,1422119,2024,1,12,6,Royal Challengers Bengaluru,Mumbai Indians,GJ Maxwell,JJ Bumrah,RM Patidar,0,0,0,none,1,GJ Maxwell,lbw,,0,1,1,0
+604,1422119,2024,2,1,1,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,4,0,4,none,0,,,,0,1,1,4
+605,1422119,2024,2,1,2,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,2,0,2,none,0,,,,0,1,1,2
+606,1422119,2024,2,1,3,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,6,0,6,none,0,,,,0,1,1,6
+607,1422119,2024,2,1,4,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+608,1422119,2024,2,1,5,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,5,0,5,none,0,,,,0,1,1,5
+609,1422119,2024,2,1,6,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+610,1422119,2024,2,2,1,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+611,1422119,2024,2,2,2,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,1,0,1,none,0,,,,0,1,1,1
+612,1422119,2024,2,2,3,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,6,0,6,none,0,,,,0,1,1,6
+613,1422119,2024,2,2,4,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+614,1422119,2024,2,2,5,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+615,1422119,2024,2,2,6,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+616,1422119,2024,2,3,1,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,4,0,4,none,0,,,,0,1,1,4
+617,1422119,2024,2,3,2,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+618,1422119,2024,2,3,3,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,6,0,6,none,0,,,,0,1,1,6
+619,1422119,2024,2,3,4,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+620,1422119,2024,2,3,5,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,4,0,4,none,0,,,,0,1,1,4
+621,1422119,2024,2,3,6,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+622,1422119,2024,2,4,1,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+623,1422119,2024,2,4,2,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+624,1422119,2024,2,4,3,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,6,0,6,none,0,,,,0,1,1,6
+625,1422119,2024,2,4,4,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+626,1422119,2024,2,4,5,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+627,1422119,2024,2,4,6,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+628,1422119,2024,2,5,1,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+629,1422119,2024,2,5,2,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+630,1422119,2024,2,5,3,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+631,1422119,2024,2,5,4,Mumbai Indians,Royal Challengers Bengaluru,RG Sharma,Mohammed Siraj,SA Yadav,0,0,0,none,0,,,,0,1,1,0
+632,1422130,2024,1,17,1,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,4,0,4,none,0,,,,0,1,1,4
+633,1422130,2024,1,17,2,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,2,0,2,none,0,,,,0,1,1,2
+634,1422130,2024,1,17,3,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,6,0,6,none,0,,,,0,1,1,6
+635,1422130,2024,1,17,4,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+636,1422130,2024,1,17,5,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,5,0,5,none,0,,,,0,1,1,5
+637,1422130,2024,1,17,6,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+638,1422130,2024,1,18,1,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+639,1422130,2024,1,18,2,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,1,0,1,none,0,,,,0,1,1,1
+640,1422130,2024,1,18,3,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,6,0,6,none,0,,,,0,1,1,6
+641,1422130,2024,1,18,4,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+642,1422130,2024,1,18,5,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+643,1422130,2024,1,18,6,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+644,1422130,2024,1,19,1,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,0,0,0,none,0,,,,0,1,1,0
+645,1422130,2024,1,19,2,Gujarat Titans,Royal Challengers Bengaluru,Rashid Khan,Mohammed Siraj,R Tewatia,0,0,0,none,1,Rashid Khan,caught,V Kohli,0,1,1,0
+646,1422130,2024,2,1,1,Royal Challengers Bengaluru,Gujarat Titans,F du Plessis,Rashid Khan,V Kohli,4,0,4,none,0,,,,0,1,1,4
+647,1422130,2024,2,1,2,Royal Challengers Bengaluru,Gujarat Titans,F du Plessis,Rashid Khan,V Kohli,2,0,2,none,0,,,,0,1,1,2
+648,1422130,2024,2,1,3,Royal Challengers Bengaluru,Gujarat Titans,F du Plessis,Rashid Khan,V Kohli,6,0,6,none,0,,,,0,1,1,6
+649,1422130,2024,2,1,4,Royal Challengers Bengaluru,Gujarat Titans,F du Plessis,Rashid Khan,V Kohli,0,0,0,none,0,,,,0,1,1,0
+650,1422130,2024,2,1,5,Royal Challengers Bengaluru,Gujarat Titans,F du Plessis,Rashid Khan,V Kohli,1,0,1,none,0,,,,0,1,1,1
+651,1422130,2024,2,1,6,Royal Challengers Bengaluru,Gujarat Titans,F du Plessis,Rashid Khan,V Kohli,0,0,0,none,0,,,,0,1,1,0
+652,1422130,2024,2,2,1,Royal Challengers Bengaluru,Gujarat Titans,F du Plessis,Rashid Khan,V Kohli,0,0,0,none,0,,,,0,1,1,0
+653,1422130,2024,2,2,2,Royal Challengers Bengaluru,Gujarat Titans,F du Plessis,Rashid Khan,V Kohli,1,0,1,none,0,,,,0,1,1,1
+654,1422130,2024,2,2,3,Royal Challengers Bengaluru,Gujarat Titans,F du Plessis,Rashid Khan,V Kohli,0,0,0,none,0,,,,0,1,1,0
+655,1422130,2024,2,2,4,Royal Challengers Bengaluru,Gujarat Titans,F du Plessis,Rashid Khan,V Kohli,0,0,0,none,1,F du Plessis,bowled,,0,1,1,0
+656,1422130,2024,2,3,1,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,4,0,4,none,0,,,,0,1,1,4
+657,1422130,2024,2,3,2,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,2,0,2,none,0,,,,0,1,1,2
+658,1422130,2024,2,3,3,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,6,0,6,none,0,,,,0,1,1,6
+659,1422130,2024,2,3,4,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+660,1422130,2024,2,3,5,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,5,0,5,none,0,,,,0,1,1,5
+661,1422130,2024,2,3,6,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+662,1422130,2024,2,4,1,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+663,1422130,2024,2,4,2,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,1,0,1,none,0,,,,0,1,1,1
+664,1422130,2024,2,4,3,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,6,0,6,none,0,,,,0,1,1,6
+665,1422130,2024,2,4,4,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+666,1422130,2024,2,4,5,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+667,1422130,2024,2,4,6,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+668,1422130,2024,2,5,1,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,4,0,4,none,0,,,,0,1,1,4
+669,1422130,2024,2,5,2,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+670,1422130,2024,2,5,3,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,6,0,6,none,0,,,,0,1,1,6
+671,1422130,2024,2,5,4,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+672,1422130,2024,2,5,5,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,4,0,4,none,0,,,,0,1,1,4
+673,1422130,2024,2,5,6,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+674,1422130,2024,2,6,1,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+675,1422130,2024,2,6,2,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+676,1422130,2024,2,6,3,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,6,0,6,none,0,,,,0,1,1,6
+677,1422130,2024,2,6,4,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+678,1422130,2024,2,6,5,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+679,1422130,2024,2,6,6,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+680,1422130,2024,2,7,1,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,4,0,4,none,0,,,,0,1,1,4
+681,1422130,2024,2,7,2,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+682,1422130,2024,2,7,3,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,6,0,6,none,0,,,,0,1,1,6
+683,1422130,2024,2,7,4,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+684,1422130,2024,2,7,5,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,4,0,4,none,0,,,,0,1,1,4
+685,1422130,2024,2,7,6,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+686,1422130,2024,2,8,1,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+687,1422130,2024,2,8,2,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+688,1422130,2024,2,8,3,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,6,0,6,none,0,,,,0,1,1,6
+689,1422130,2024,2,8,4,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+690,1422130,2024,2,8,5,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+691,1422130,2024,2,8,6,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+692,1422130,2024,2,9,1,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,4,0,4,none,0,,,,0,1,1,4
+693,1422130,2024,2,9,2,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+694,1422130,2024,2,9,3,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,6,0,6,none,0,,,,0,1,1,6
+695,1422130,2024,2,9,4,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+696,1422130,2024,2,9,5,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,4,0,4,none,0,,,,0,1,1,4
+697,1422130,2024,2,9,6,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+698,1422130,2024,2,10,1,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+699,1422130,2024,2,10,2,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+700,1422130,2024,2,10,3,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,6,0,6,none,0,,,,0,1,1,6
+701,1422130,2024,2,10,4,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+702,1422130,2024,2,10,5,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+703,1422130,2024,2,10,6,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+704,1422130,2024,2,11,1,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,4,0,4,none,0,,,,0,1,1,4
+705,1422130,2024,2,11,2,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+706,1422130,2024,2,11,3,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,6,0,6,none,0,,,,0,1,1,6
+707,1422130,2024,2,11,4,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+708,1422130,2024,2,11,5,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,4,0,4,none,0,,,,0,1,1,4
+709,1422130,2024,2,11,6,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+710,1422130,2024,2,12,1,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+711,1422130,2024,2,12,2,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+712,1422130,2024,2,12,3,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,4,0,4,none,0,,,,0,1,1,4
+713,1422130,2024,2,12,4,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+714,1422130,2024,2,12,5,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+715,1422130,2024,2,12,6,Royal Challengers Bengaluru,Gujarat Titans,V Kohli,Rashid Khan,RM Patidar,0,0,0,none,0,,,,0,1,1,0
+716,1422141,2024,1,18,1,Chennai Super Kings,Punjab Kings,MS Dhoni,Arshdeep Singh,RA Jadeja,4,0,4,none,0,,,,0,1,1,4
+717,1422141,2024,1,18,2,Chennai Super Kings,Punjab Kings,MS Dhoni,Arshdeep Singh,RA Jadeja,2,0,2,none,0,,,,0,1,1,2
+718,1422141,2024,1,18,3,Chennai Super Kings,Punjab Kings,MS Dhoni,Arshdeep Singh,RA Jadeja,6,0,6,none,0,,,,0,1,1,6
+719,1422141,2024,1,18,4,Chennai Super Kings,Punjab Kings,MS Dhoni,Arshdeep Singh,RA Jadeja,0,0,0,none,0,,,,0,1,1,0
+720,1422141,2024,1,18,5,Chennai Super Kings,Punjab Kings,MS Dhoni,Arshdeep Singh,RA Jadeja,5,0,5,none,0,,,,0,1,1,5
+721,1422141,2024,1,18,6,Chennai Super Kings,Punjab Kings,MS Dhoni,Arshdeep Singh,RA Jadeja,0,0,0,none,0,,,,0,1,1,0
+722,1422141,2024,1,19,1,Chennai Super Kings,Punjab Kings,MS Dhoni,Arshdeep Singh,RA Jadeja,0,0,0,none,0,,,,0,1,1,0
+723,1422141,2024,1,19,2,Chennai Super Kings,Punjab Kings,MS Dhoni,Arshdeep Singh,RA Jadeja,1,0,1,none,0,,,,0,1,1,1
+724,1422141,2024,1,19,3,Chennai Super Kings,Punjab Kings,MS Dhoni,Arshdeep Singh,RA Jadeja,6,0,6,none,0,,,,0,1,1,6
+725,1422141,2024,1,19,4,Chennai Super Kings,Punjab Kings,MS Dhoni,Arshdeep Singh,RA Jadeja,0,0,0,none,0,,,,0,1,1,0
+726,1422141,2024,1,19,5,Chennai Super Kings,Punjab Kings,MS Dhoni,Arshdeep Singh,RA Jadeja,0,0,0,none,0,,,,0,1,1,0
+727,1422141,2024,1,19,6,Chennai Super Kings,Punjab Kings,MS Dhoni,Arshdeep Singh,RA Jadeja,0,0,0,none,0,,,,0,1,1,0
+728,1422141,2024,1,20,1,Chennai Super Kings,Punjab Kings,MS Dhoni,Arshdeep Singh,RA Jadeja,4,0,4,none,0,,,,0,1,1,4
+729,1422141,2024,1,20,2,Chennai Super Kings,Punjab Kings,MS Dhoni,Arshdeep Singh,RA Jadeja,0,0,0,none,0,,,,0,1,1,0
+730,1422141,2024,1,20,3,Chennai Super Kings,Punjab Kings,MS Dhoni,Arshdeep Singh,RA Jadeja,0,0,0,none,0,,,,0,1,1,0
+731,1422141,2024,1,20,4,Chennai Super Kings,Punjab Kings,MS Dhoni,Arshdeep Singh,RA Jadeja,0,0,0,none,1,MS Dhoni,caught,S Dhawan,0,1,1,0
+732,1304047,2022,3,1,1,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,JJ Bumrah,F du Plessis,6,0,6,none,0,,,,1,1,1,6

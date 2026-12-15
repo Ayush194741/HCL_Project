@@ -1,0 +1,14 @@
+season,player_name,innings,balls_bowled,runs_conceded,wickets,dot_balls_bowled,wides_conceded,noballs_conceded,best_bowling,overs,economy_rate,bowling_average,bowling_strike_rate,primary_team,rank_min,dense_rank
+2022,Rashid Khan,2,89,131,3,59,1,0,2/37,14.5,8.83,43.67,29.67,Gujarat Titans,1,1
+2022,JJ Bumrah,1,75,106,1,52,1,1,1/106,12.3,8.48,106.0,75.0,Mumbai Indians,2,2
+2022,RA Jadeja,1,45,66,1,29,0,0,1/66,7.3,8.8,66.0,45.0,Chennai Super Kings,2,2
+2022,Mohammed Siraj,2,73,108,1,48,0,0,1/82,12.1,8.88,108.0,73.0,Royal Challengers Bengaluru,2,2
+2023,Rashid Khan,1,31,43,2,20,0,0,2/43,5.1,8.32,21.5,15.5,Gujarat Titans,1,1
+2023,JJ Bumrah,2,103,155,2,67,0,0,2/73,17.1,9.03,77.5,51.5,Mumbai Indians,1,1
+2023,RA Jadeja,1,36,50,1,25,0,0,1/50,6.0,8.33,50.0,36.0,Chennai Super Kings,3,2
+2023,Mohammed Siraj,1,44,68,1,29,0,0,1/68,7.2,9.27,68.0,44.0,Royal Challengers Bengaluru,3,2
+2023,Kuldeep Yadav,1,50,82,1,32,0,0,1/82,8.2,9.84,82.0,50.0,Delhi Capitals,3,2
+2024,JJ Bumrah,1,54,71,3,36,0,0,3/71,9.0,7.89,23.67,18.0,Mumbai Indians,1,1
+2024,Mohammed Siraj,2,42,68,1,26,0,0,1/24,7.0,9.71,68.0,42.0,Royal Challengers Bengaluru,2,2
+2024,Rashid Khan,1,70,116,1,43,0,0,1/116,11.4,9.94,116.0,70.0,Gujarat Titans,2,2
+2024,Arshdeep Singh,1,16,28,1,9,0,0,1/28,2.4,10.5,28.0,16.0,Punjab Kings,2,2

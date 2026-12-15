@@ -1,0 +1,25 @@
+season,player_name,innings,runs,balls_faced,fours,sixes,dot_balls,dismissals,fifties,hundreds,highest_score,highest_score_display,not_outs,batting_average,strike_rate,boundary_pct,primary_team,rank_min,dense_rank
+2022,V Kohli,2,100,73,9,9,50,1,1,0,64,64*,1,100.0,136.99,90.0,Royal Challengers Bengaluru,1,1
+2022,RD Gaikwad,1,52,38,5,4,26,1,1,0,52,52,0,52.0,136.84,84.62,Chennai Super Kings,2,2
+2022,RG Sharma,1,52,36,5,4,24,1,1,0,52,52,0,52.0,144.44,84.62,Mumbai Indians,2,2
+2022,Shubman Gill,1,48,35,4,4,24,1,0,0,48,48,0,48.0,137.14,83.33,Gujarat Titans,4,3
+2022,MS Dhoni,1,42,24,4,3,14,0,0,0,42,42*,1,,175.0,80.95,Chennai Super Kings,5,4
+2022,F du Plessis,1,40,30,4,3,21,1,0,0,40,40,0,40.0,133.33,85.0,Royal Challengers Bengaluru,6,5
+2022,Ishan Kishan,1,30,22,3,2,15,1,0,0,30,30,0,30.0,136.36,80.0,Mumbai Indians,7,6
+2022,Rashid Khan,1,26,15,2,2,9,0,0,0,26,26*,1,,173.33,76.92,Gujarat Titans,8,7
+2022,R Tewatia,1,18,10,1,1,5,0,0,0,18,18*,1,,180.0,55.56,Gujarat Titans,9,8
+2022,KD Karthik,1,0,0,0,0,0,1,0,0,0,0,0,0.0,,,Royal Challengers Bengaluru,10,9
+2023,RG Sharma,2,118,80,11,10,54,2,2,0,68,68,0,59.0,147.5,88.14,Mumbai Indians,1,1
+2023,Shubman Gill,1,82,50,8,7,32,1,1,0,82,82,0,82.0,164.0,90.24,Gujarat Titans,2,2
+2023,V Kohli,1,82,54,8,7,36,0,1,0,82,82*,1,,151.85,90.24,Royal Challengers Bengaluru,2,2
+2023,MS Dhoni,1,34,18,2,3,10,0,0,0,34,34*,1,,188.89,76.47,Chennai Super Kings,4,3
+2023,RD Gaikwad,1,22,18,2,1,12,1,0,0,22,22,0,22.0,122.22,63.64,Chennai Super Kings,5,4
+2023,RR Pant,1,22,15,2,1,9,1,0,0,22,22,0,22.0,146.67,63.64,Delhi Capitals,5,4
+2023,DA Warner,1,21,16,2,1,11,1,0,0,21,21,0,21.0,131.25,66.67,Delhi Capitals,7,5
+2023,RA Jadeja,1,17,13,1,1,9,1,0,0,17,17,0,17.0,130.77,58.82,Chennai Super Kings,8,6
+2024,V Kohli,2,156,98,14,14,64,1,1,1,102,102*,1,156.0,159.18,89.74,Royal Challengers Bengaluru,1,1
+2024,RG Sharma,1,44,28,3,4,18,0,0,0,44,44*,1,,157.14,81.82,Mumbai Indians,2,2
+2024,MS Dhoni,1,28,16,2,2,9,1,0,0,28,28,0,28.0,175.0,71.43,Chennai Super Kings,3,3
+2024,F du Plessis,2,27,20,2,2,11,2,0,0,14,14,0,13.5,135.0,74.07,Royal Challengers Bengaluru,4,4
+2024,Rashid Khan,1,24,14,1,2,8,1,0,0,24,24,0,24.0,171.43,66.67,Gujarat Titans,5,5
+2024,GJ Maxwell,1,4,6,0,0,4,1,0,0,4,4,0,4.0,66.67,0.0,Royal Challengers Bengaluru,6,6

@@ -1,0 +1,27 @@
+player_id,player_name,primary_team,matches_played,batting_innings,runs,balls_faced,fours,sixes,dot_balls,dismissals,fifties,hundreds,highest_score,highest_score_display,not_outs,batting_average,strike_rate,boundary_pct,batting_runs_rank,batting_runs_dense_rank,bowling_innings,balls_bowled,runs_conceded,wickets,dot_balls_bowled,wides_conceded,noballs_conceded,best_bowling,overs,economy_rate,bowling_average,bowling_strike_rate,bowling_wickets_rank,bowling_wickets_dense_rank,player_role
+1,AR Patel,Unknown,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Batter
+2,Arshdeep Singh,Punjab Kings,1,,,,,,,,,,,,,,,,,,1.0,16.0,28.0,1.0,9.0,0.0,0.0,1/28,2.4,10.5,28.0,16.0,5.0,4.0,Bowler
+3,B Sai Sudharsan,Unknown,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Batter
+4,DA Warner,Delhi Capitals,1,1.0,21.0,16.0,2.0,1.0,11.0,1.0,0.0,0.0,21.0,21,0.0,21.0,131.25,66.67,10.0,10.0,,,,,,,,,,,,,,,Batter
+5,DP Conway,Unknown,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Batter
+6,F du Plessis,Royal Challengers Bengaluru,4,3.0,67.0,50.0,6.0,5.0,32.0,3.0,0.0,0.0,40.0,40,0.0,22.33,134.0,80.6,6.0,6.0,,,,,,,,,,,,,,,Batter
+7,GJ Maxwell,Royal Challengers Bengaluru,2,1.0,4.0,6.0,0.0,0.0,4.0,1.0,0.0,0.0,4.0,4,0.0,4.0,66.67,0.0,13.0,13.0,,,,,,,,,,,,,,,Batter
+8,HH Pandya,Unknown,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Batter
+9,Ishan Kishan,Mumbai Indians,2,1.0,30.0,22.0,3.0,2.0,15.0,1.0,0.0,0.0,30.0,30,0.0,30.0,136.36,80.0,8.0,8.0,,,,,,,,,,,,,,,Batter
+10,JJ Bumrah,Mumbai Indians,4,,,,,,,,,,,,,,,,,,4.0,232.0,332.0,6.0,155.0,1.0,1.0,3/71,38.4,8.59,55.33,38.67,1.0,1.0,Bowler
+11,KD Karthik,Royal Challengers Bengaluru,1,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0,0.0,0.0,,,14.0,14.0,,,,,,,,,,,,,,,Batter
+12,Kuldeep Yadav,Delhi Capitals,1,,,,,,,,,,,,,,,,,,1.0,50.0,82.0,1.0,32.0,0.0,0.0,1/82,8.2,9.84,82.0,50.0,5.0,4.0,Bowler
+13,MS Dhoni,Chennai Super Kings,3,3.0,104.0,58.0,8.0,8.0,33.0,1.0,0.0,0.0,42.0,42*,2.0,104.0,179.31,76.92,4.0,4.0,,,,,,,,,,,,,,,Batter
+14,Mohammed Siraj,Royal Challengers Bengaluru,5,,,,,,,,,,,,,,,,,,5.0,159.0,244.0,3.0,103.0,0.0,0.0,1/24,26.3,9.21,81.33,53.0,3.0,2.0,Bowler
+15,PP Shaw,Unknown,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Batter
+16,R Tewatia,Gujarat Titans,3,1.0,18.0,10.0,1.0,1.0,5.0,0.0,0.0,0.0,18.0,18*,1.0,,180.0,55.56,11.0,11.0,,,,,,,,,,,,,,,Batter
+17,RA Jadeja,Chennai Super Kings,3,1.0,17.0,13.0,1.0,1.0,9.0,1.0,0.0,0.0,17.0,17,0.0,17.0,130.77,58.82,12.0,12.0,2.0,81.0,116.0,2.0,54.0,0.0,0.0,1/50,13.3,8.59,58.0,40.5,4.0,3.0,Bowler
+18,RD Gaikwad,Chennai Super Kings,2,2.0,74.0,56.0,7.0,5.0,38.0,2.0,1.0,0.0,52.0,52,0.0,37.0,132.14,78.38,5.0,5.0,,,,,,,,,,,,,,,Batter
+19,RG Sharma,Mumbai Indians,4,4.0,214.0,144.0,19.0,18.0,96.0,3.0,3.0,0.0,68.0,68,1.0,71.33,148.61,85.98,2.0,2.0,,,,,,,,,,,,,,,Batter
+20,RM Patidar,Unknown,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Batter
+21,RR Pant,Delhi Capitals,1,1.0,22.0,15.0,2.0,1.0,9.0,1.0,0.0,0.0,22.0,22,0.0,22.0,146.67,63.64,9.0,9.0,,,,,,,,,,,,,,,Batter
+22,Rashid Khan,Gujarat Titans,4,2.0,50.0,29.0,3.0,4.0,17.0,1.0,0.0,0.0,26.0,26*,1.0,50.0,172.41,72.0,7.0,7.0,4.0,190.0,290.0,6.0,122.0,1.0,0.0,2/37,31.4,9.16,48.33,31.67,1.0,1.0,All-Rounder
+23,S Dube,Unknown,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Batter
+24,SA Yadav,Unknown,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Batter
+25,Shubman Gill,Gujarat Titans,2,2.0,130.0,85.0,12.0,11.0,56.0,2.0,1.0,0.0,82.0,82,0.0,65.0,152.94,87.69,3.0,3.0,,,,,,,,,,,,,,,Batter
+26,V Kohli,Royal Challengers Bengaluru,5,5.0,338.0,225.0,31.0,30.0,150.0,2.0,3.0,1.0,102.0,102*,3.0,169.0,150.22,89.94,1.0,1.0,,,,,,,,,,,,,,,Batter

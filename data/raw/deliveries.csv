@@ -1,0 +1,736 @@
+match_id,inning,batting_team,bowling_team,over,ball,batter,bowler,non_striker,batsman_runs,extra_runs,total_runs,extras_type,is_wicket,player_dismissed,dismissal_kind,fielder,is_super_over
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,1.0,1.0,V Kohli,JJ Bumrah,F du Plessis,0.0,1.0,1.0,wides,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,1.0,2.0,V Kohli,JJ Bumrah,F du Plessis,1.0,1.0,2.0,noballs,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,1.0,3.0,V Kohli,JJ Bumrah,F du Plessis,4.0,0.0,4.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,1.0,4.0,V Kohli,JJ Bumrah,F du Plessis,2.0,0.0,2.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,1.0,5.0,V Kohli,JJ Bumrah,F du Plessis,6.0,0.0,6.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,1.0,6.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,2.0,1.0,V Kohli,JJ Bumrah,F du Plessis,6.0,0.0,6.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,2.0,2.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,2.0,3.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,2.0,4.0,V Kohli,JJ Bumrah,F du Plessis,1.0,0.0,1.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,2.0,5.0,V Kohli,JJ Bumrah,F du Plessis,6.0,0.0,6.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,2.0,6.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,3.0,1.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,3.0,2.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,3.0,3.0,V Kohli,JJ Bumrah,F du Plessis,4.0,0.0,4.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,3.0,4.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,3.0,5.0,V Kohli,JJ Bumrah,F du Plessis,6.0,0.0,6.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,3.0,6.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,4.0,1.0,V Kohli,JJ Bumrah,F du Plessis,4.0,0.0,4.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,4.0,2.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,4.0,3.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,4.0,4.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,4.0,5.0,V Kohli,JJ Bumrah,F du Plessis,6.0,0.0,6.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,4.0,6.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,5.0,1.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,5.0,2.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,5.0,3.0,V Kohli,JJ Bumrah,F du Plessis,4.0,0.0,4.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,5.0,4.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,5.0,5.0,V Kohli,JJ Bumrah,F du Plessis,6.0,0.0,6.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,5.0,6.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,6.0,1.0,V Kohli,JJ Bumrah,F du Plessis,4.0,0.0,4.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,6.0,2.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,6.0,3.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,6.0,4.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,6.0,5.0,V Kohli,JJ Bumrah,F du Plessis,4.0,0.0,4.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,6.0,6.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,7.0,1.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,7.0,2.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,7.0,3.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,7.0,4.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,7.0,5.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,7.0,6.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,8.0,1.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,8.0,2.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,8.0,3.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,8.0,4.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,8.0,5.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,9.0,1.0,F du Plessis,JJ Bumrah,V Kohli,4.0,0.0,4.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,9.0,2.0,F du Plessis,JJ Bumrah,V Kohli,1.0,0.0,1.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,9.0,3.0,F du Plessis,JJ Bumrah,V Kohli,6.0,0.0,6.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,9.0,4.0,F du Plessis,JJ Bumrah,V Kohli,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,9.0,5.0,F du Plessis,JJ Bumrah,V Kohli,5.0,0.0,5.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,9.0,6.0,F du Plessis,JJ Bumrah,V Kohli,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,10.0,1.0,F du Plessis,JJ Bumrah,V Kohli,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,10.0,2.0,F du Plessis,JJ Bumrah,V Kohli,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,10.0,3.0,F du Plessis,JJ Bumrah,V Kohli,6.0,0.0,6.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,10.0,4.0,F du Plessis,JJ Bumrah,V Kohli,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,10.0,5.0,F du Plessis,JJ Bumrah,V Kohli,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,10.0,6.0,F du Plessis,JJ Bumrah,V Kohli,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,11.0,1.0,F du Plessis,JJ Bumrah,V Kohli,4.0,0.0,4.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,11.0,2.0,F du Plessis,JJ Bumrah,V Kohli,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,11.0,3.0,F du Plessis,JJ Bumrah,V Kohli,6.0,0.0,6.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,11.0,4.0,F du Plessis,JJ Bumrah,V Kohli,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,11.0,5.0,F du Plessis,JJ Bumrah,V Kohli,4.0,0.0,4.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,11.0,6.0,F du Plessis,JJ Bumrah,V Kohli,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,12.0,1.0,F du Plessis,JJ Bumrah,V Kohli,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,12.0,2.0,F du Plessis,JJ Bumrah,V Kohli,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,12.0,3.0,F du Plessis,JJ Bumrah,V Kohli,4.0,0.0,4.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,12.0,4.0,F du Plessis,JJ Bumrah,V Kohli,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,12.0,5.0,F du Plessis,JJ Bumrah,V Kohli,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,12.0,6.0,F du Plessis,JJ Bumrah,V Kohli,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,13.0,1.0,F du Plessis,JJ Bumrah,V Kohli,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,13.0,2.0,F du Plessis,JJ Bumrah,V Kohli,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,13.0,3.0,F du Plessis,JJ Bumrah,V Kohli,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,13.0,4.0,F du Plessis,JJ Bumrah,V Kohli,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,13.0,5.0,F du Plessis,JJ Bumrah,V Kohli,0.0,0.0,0.0,,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,13.0,6.0,F du Plessis,JJ Bumrah,V Kohli,0.0,0.0,0.0,,1,F du Plessis,caught,RG Sharma,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,1.0,1.0,RG Sharma,Mohammed Siraj,Ishan Kishan,4.0,0.0,4.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,1.0,2.0,RG Sharma,Mohammed Siraj,Ishan Kishan,2.0,0.0,2.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,1.0,3.0,RG Sharma,Mohammed Siraj,Ishan Kishan,6.0,0.0,6.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,1.0,4.0,RG Sharma,Mohammed Siraj,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,1.0,5.0,RG Sharma,Mohammed Siraj,Ishan Kishan,5.0,0.0,5.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,1.0,6.0,RG Sharma,Mohammed Siraj,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,2.0,1.0,RG Sharma,Mohammed Siraj,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,2.0,2.0,RG Sharma,Mohammed Siraj,Ishan Kishan,1.0,0.0,1.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,2.0,3.0,RG Sharma,Mohammed Siraj,Ishan Kishan,6.0,0.0,6.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,2.0,4.0,RG Sharma,Mohammed Siraj,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,2.0,5.0,RG Sharma,Mohammed Siraj,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,2.0,6.0,RG Sharma,Mohammed Siraj,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,3.0,1.0,RG Sharma,Mohammed Siraj,Ishan Kishan,4.0,0.0,4.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,3.0,2.0,RG Sharma,Mohammed Siraj,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,3.0,3.0,RG Sharma,Mohammed Siraj,Ishan Kishan,6.0,0.0,6.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,3.0,4.0,RG Sharma,Mohammed Siraj,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,3.0,5.0,RG Sharma,Mohammed Siraj,Ishan Kishan,4.0,0.0,4.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,3.0,6.0,RG Sharma,Mohammed Siraj,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,4.0,1.0,RG Sharma,Mohammed Siraj,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,4.0,2.0,RG Sharma,Mohammed Siraj,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,4.0,3.0,RG Sharma,Mohammed Siraj,Ishan Kishan,6.0,0.0,6.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,4.0,4.0,RG Sharma,Mohammed Siraj,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,4.0,5.0,RG Sharma,Mohammed Siraj,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,4.0,6.0,RG Sharma,Mohammed Siraj,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,5.0,1.0,RG Sharma,Mohammed Siraj,Ishan Kishan,4.0,0.0,4.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,5.0,2.0,RG Sharma,Mohammed Siraj,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,5.0,3.0,RG Sharma,Mohammed Siraj,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,5.0,4.0,RG Sharma,Mohammed Siraj,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,5.0,5.0,RG Sharma,Mohammed Siraj,Ishan Kishan,4.0,0.0,4.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,5.0,6.0,RG Sharma,Mohammed Siraj,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,6.0,1.0,RG Sharma,Mohammed Siraj,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,6.0,2.0,RG Sharma,Mohammed Siraj,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,6.0,3.0,RG Sharma,Mohammed Siraj,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,6.0,4.0,RG Sharma,Mohammed Siraj,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,6.0,5.0,RG Sharma,Mohammed Siraj,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,6.0,6.0,RG Sharma,Mohammed Siraj,Ishan Kishan,0.0,0.0,0.0,,1,RG Sharma,bowled,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,7.0,1.0,Ishan Kishan,Mohammed Siraj,RG Sharma,4.0,0.0,4.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,7.0,2.0,Ishan Kishan,Mohammed Siraj,RG Sharma,1.0,0.0,1.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,7.0,3.0,Ishan Kishan,Mohammed Siraj,RG Sharma,6.0,0.0,6.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,7.0,4.0,Ishan Kishan,Mohammed Siraj,RG Sharma,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,7.0,5.0,Ishan Kishan,Mohammed Siraj,RG Sharma,5.0,0.0,5.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,7.0,6.0,Ishan Kishan,Mohammed Siraj,RG Sharma,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,8.0,1.0,Ishan Kishan,Mohammed Siraj,RG Sharma,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,8.0,2.0,Ishan Kishan,Mohammed Siraj,RG Sharma,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,8.0,3.0,Ishan Kishan,Mohammed Siraj,RG Sharma,6.0,0.0,6.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,8.0,4.0,Ishan Kishan,Mohammed Siraj,RG Sharma,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,8.0,5.0,Ishan Kishan,Mohammed Siraj,RG Sharma,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,8.0,6.0,Ishan Kishan,Mohammed Siraj,RG Sharma,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,9.0,1.0,Ishan Kishan,Mohammed Siraj,RG Sharma,4.0,0.0,4.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,9.0,2.0,Ishan Kishan,Mohammed Siraj,RG Sharma,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,9.0,3.0,Ishan Kishan,Mohammed Siraj,RG Sharma,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,9.0,4.0,Ishan Kishan,Mohammed Siraj,RG Sharma,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,9.0,5.0,Ishan Kishan,Mohammed Siraj,RG Sharma,4.0,0.0,4.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,9.0,6.0,Ishan Kishan,Mohammed Siraj,RG Sharma,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,10.0,1.0,Ishan Kishan,Mohammed Siraj,RG Sharma,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,10.0,2.0,Ishan Kishan,Mohammed Siraj,RG Sharma,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,10.0,3.0,Ishan Kishan,Mohammed Siraj,RG Sharma,0.0,0.0,0.0,,0,,,,0
+1304047,2,Mumbai Indians,Royal Challengers Bangalore,10.0,4.0,Ishan Kishan,Mohammed Siraj,RG Sharma,0.0,0.0,0.0,,1,Ishan Kishan,run out,V Kohli,0
+1304055,1,Chennai Super Kings,Gujarat Titans,1.0,1.0,RD Gaikwad,Rashid Khan,DP Conway,4.0,0.0,4.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,1.0,2.0,RD Gaikwad,Rashid Khan,DP Conway,2.0,0.0,2.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,1.0,3.0,RD Gaikwad,Rashid Khan,DP Conway,6.0,0.0,6.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,1.0,4.0,RD Gaikwad,Rashid Khan,DP Conway,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,1.0,5.0,RD Gaikwad,Rashid Khan,DP Conway,5.0,0.0,5.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,1.0,6.0,RD Gaikwad,Rashid Khan,DP Conway,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,2.0,1.0,RD Gaikwad,Rashid Khan,DP Conway,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,2.0,2.0,RD Gaikwad,Rashid Khan,DP Conway,1.0,0.0,1.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,2.0,3.0,RD Gaikwad,Rashid Khan,DP Conway,6.0,0.0,6.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,2.0,4.0,RD Gaikwad,Rashid Khan,DP Conway,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,2.0,5.0,RD Gaikwad,Rashid Khan,DP Conway,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,2.0,6.0,RD Gaikwad,Rashid Khan,DP Conway,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,3.0,1.0,RD Gaikwad,Rashid Khan,DP Conway,4.0,0.0,4.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,3.0,2.0,RD Gaikwad,Rashid Khan,DP Conway,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,3.0,3.0,RD Gaikwad,Rashid Khan,DP Conway,6.0,0.0,6.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,3.0,4.0,RD Gaikwad,Rashid Khan,DP Conway,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,3.0,5.0,RD Gaikwad,Rashid Khan,DP Conway,4.0,0.0,4.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,3.0,6.0,RD Gaikwad,Rashid Khan,DP Conway,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,4.0,1.0,RD Gaikwad,Rashid Khan,DP Conway,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,4.0,2.0,RD Gaikwad,Rashid Khan,DP Conway,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,4.0,3.0,RD Gaikwad,Rashid Khan,DP Conway,6.0,0.0,6.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,4.0,4.0,RD Gaikwad,Rashid Khan,DP Conway,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,4.0,5.0,RD Gaikwad,Rashid Khan,DP Conway,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,4.0,6.0,RD Gaikwad,Rashid Khan,DP Conway,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,5.0,1.0,RD Gaikwad,Rashid Khan,DP Conway,4.0,0.0,4.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,5.0,2.0,RD Gaikwad,Rashid Khan,DP Conway,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,5.0,3.0,RD Gaikwad,Rashid Khan,DP Conway,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,5.0,4.0,RD Gaikwad,Rashid Khan,DP Conway,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,5.0,5.0,RD Gaikwad,Rashid Khan,DP Conway,4.0,0.0,4.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,5.0,6.0,RD Gaikwad,Rashid Khan,DP Conway,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,6.0,1.0,RD Gaikwad,Rashid Khan,DP Conway,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,6.0,2.0,RD Gaikwad,Rashid Khan,DP Conway,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,6.0,3.0,RD Gaikwad,Rashid Khan,DP Conway,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,6.0,4.0,RD Gaikwad,Rashid Khan,DP Conway,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,6.0,5.0,RD Gaikwad,Rashid Khan,DP Conway,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,6.0,6.0,RD Gaikwad,Rashid Khan,DP Conway,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,7.0,1.0,RD Gaikwad,Rashid Khan,DP Conway,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,7.0,2.0,RD Gaikwad,Rashid Khan,DP Conway,0.0,0.0,0.0,,1,RD Gaikwad,lbw,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,15.0,1.0,MS Dhoni,Rashid Khan,RA Jadeja,4.0,0.0,4.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,15.0,2.0,MS Dhoni,Rashid Khan,RA Jadeja,2.0,0.0,2.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,15.0,3.0,MS Dhoni,Rashid Khan,RA Jadeja,6.0,0.0,6.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,15.0,4.0,MS Dhoni,Rashid Khan,RA Jadeja,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,15.0,5.0,MS Dhoni,Rashid Khan,RA Jadeja,5.0,0.0,5.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,15.0,6.0,MS Dhoni,Rashid Khan,RA Jadeja,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,16.0,1.0,MS Dhoni,Rashid Khan,RA Jadeja,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,16.0,2.0,MS Dhoni,Rashid Khan,RA Jadeja,1.0,0.0,1.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,16.0,3.0,MS Dhoni,Rashid Khan,RA Jadeja,6.0,0.0,6.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,16.0,4.0,MS Dhoni,Rashid Khan,RA Jadeja,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,16.0,5.0,MS Dhoni,Rashid Khan,RA Jadeja,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,16.0,6.0,MS Dhoni,Rashid Khan,RA Jadeja,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,17.0,1.0,MS Dhoni,Rashid Khan,RA Jadeja,4.0,0.0,4.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,17.0,2.0,MS Dhoni,Rashid Khan,RA Jadeja,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,17.0,3.0,MS Dhoni,Rashid Khan,RA Jadeja,6.0,0.0,6.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,17.0,4.0,MS Dhoni,Rashid Khan,RA Jadeja,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,17.0,5.0,MS Dhoni,Rashid Khan,RA Jadeja,4.0,0.0,4.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,17.0,6.0,MS Dhoni,Rashid Khan,RA Jadeja,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,18.0,1.0,MS Dhoni,Rashid Khan,RA Jadeja,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,18.0,2.0,MS Dhoni,Rashid Khan,RA Jadeja,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,18.0,3.0,MS Dhoni,Rashid Khan,RA Jadeja,4.0,0.0,4.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,18.0,4.0,MS Dhoni,Rashid Khan,RA Jadeja,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,18.0,5.0,MS Dhoni,Rashid Khan,RA Jadeja,0.0,0.0,0.0,,0,,,,0
+1304055,1,Chennai Super Kings,Gujarat Titans,18.0,6.0,MS Dhoni,Rashid Khan,RA Jadeja,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,17.0,1.0,R Tewatia,RA Jadeja,HH Pandya,4.0,0.0,4.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,17.0,2.0,R Tewatia,RA Jadeja,HH Pandya,2.0,0.0,2.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,17.0,3.0,R Tewatia,RA Jadeja,HH Pandya,6.0,0.0,6.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,17.0,4.0,R Tewatia,RA Jadeja,HH Pandya,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,17.0,5.0,R Tewatia,RA Jadeja,HH Pandya,5.0,0.0,5.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,17.0,6.0,R Tewatia,RA Jadeja,HH Pandya,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,18.0,1.0,R Tewatia,RA Jadeja,HH Pandya,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,18.0,2.0,R Tewatia,RA Jadeja,HH Pandya,1.0,0.0,1.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,18.0,3.0,R Tewatia,RA Jadeja,HH Pandya,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,18.0,4.0,R Tewatia,RA Jadeja,HH Pandya,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,1.0,1.0,Shubman Gill,RA Jadeja,R Tewatia,4.0,0.0,4.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,1.0,2.0,Shubman Gill,RA Jadeja,R Tewatia,2.0,0.0,2.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,1.0,3.0,Shubman Gill,RA Jadeja,R Tewatia,6.0,0.0,6.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,1.0,4.0,Shubman Gill,RA Jadeja,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,1.0,5.0,Shubman Gill,RA Jadeja,R Tewatia,5.0,0.0,5.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,1.0,6.0,Shubman Gill,RA Jadeja,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,2.0,1.0,Shubman Gill,RA Jadeja,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,2.0,2.0,Shubman Gill,RA Jadeja,R Tewatia,1.0,0.0,1.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,2.0,3.0,Shubman Gill,RA Jadeja,R Tewatia,6.0,0.0,6.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,2.0,4.0,Shubman Gill,RA Jadeja,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,2.0,5.0,Shubman Gill,RA Jadeja,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,2.0,6.0,Shubman Gill,RA Jadeja,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,3.0,1.0,Shubman Gill,RA Jadeja,R Tewatia,4.0,0.0,4.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,3.0,2.0,Shubman Gill,RA Jadeja,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,3.0,3.0,Shubman Gill,RA Jadeja,R Tewatia,6.0,0.0,6.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,3.0,4.0,Shubman Gill,RA Jadeja,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,3.0,5.0,Shubman Gill,RA Jadeja,R Tewatia,4.0,0.0,4.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,3.0,6.0,Shubman Gill,RA Jadeja,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,4.0,1.0,Shubman Gill,RA Jadeja,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,4.0,2.0,Shubman Gill,RA Jadeja,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,4.0,3.0,Shubman Gill,RA Jadeja,R Tewatia,6.0,0.0,6.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,4.0,4.0,Shubman Gill,RA Jadeja,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,4.0,5.0,Shubman Gill,RA Jadeja,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,4.0,6.0,Shubman Gill,RA Jadeja,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,5.0,1.0,Shubman Gill,RA Jadeja,R Tewatia,4.0,0.0,4.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,5.0,2.0,Shubman Gill,RA Jadeja,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,5.0,3.0,Shubman Gill,RA Jadeja,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,5.0,4.0,Shubman Gill,RA Jadeja,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,5.0,5.0,Shubman Gill,RA Jadeja,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,5.0,6.0,Shubman Gill,RA Jadeja,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,6.0,1.0,Shubman Gill,RA Jadeja,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,6.0,2.0,Shubman Gill,RA Jadeja,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,6.0,3.0,Shubman Gill,RA Jadeja,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,6.0,4.0,Shubman Gill,RA Jadeja,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304055,2,Gujarat Titans,Chennai Super Kings,6.0,5.0,Shubman Gill,RA Jadeja,R Tewatia,0.0,0.0,0.0,,1,Shubman Gill,caught,MS Dhoni,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,3.0,1.0,V Kohli,Rashid Khan,GJ Maxwell,4.0,0.0,4.0,,0,,,,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,3.0,2.0,V Kohli,Rashid Khan,GJ Maxwell,1.0,0.0,1.0,,0,,,,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,3.0,3.0,V Kohli,Rashid Khan,GJ Maxwell,6.0,0.0,6.0,,0,,,,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,3.0,4.0,V Kohli,Rashid Khan,GJ Maxwell,0.0,0.0,0.0,,0,,,,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,3.0,5.0,V Kohli,Rashid Khan,GJ Maxwell,5.0,0.0,5.0,,0,,,,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,3.0,6.0,V Kohli,Rashid Khan,GJ Maxwell,0.0,0.0,0.0,,0,,,,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,4.0,1.0,V Kohli,Rashid Khan,GJ Maxwell,0.0,0.0,0.0,,0,,,,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,4.0,2.0,V Kohli,Rashid Khan,GJ Maxwell,0.0,0.0,0.0,,0,,,,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,4.0,3.0,V Kohli,Rashid Khan,GJ Maxwell,6.0,0.0,6.0,,0,,,,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,4.0,4.0,V Kohli,Rashid Khan,GJ Maxwell,0.0,0.0,0.0,,0,,,,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,4.0,5.0,V Kohli,Rashid Khan,GJ Maxwell,0.0,0.0,0.0,,0,,,,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,4.0,6.0,V Kohli,Rashid Khan,GJ Maxwell,0.0,0.0,0.0,,0,,,,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,5.0,1.0,V Kohli,Rashid Khan,GJ Maxwell,4.0,0.0,4.0,,0,,,,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,5.0,2.0,V Kohli,Rashid Khan,GJ Maxwell,0.0,0.0,0.0,,0,,,,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,5.0,3.0,V Kohli,Rashid Khan,GJ Maxwell,6.0,0.0,6.0,,0,,,,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,5.0,4.0,V Kohli,Rashid Khan,GJ Maxwell,0.0,0.0,0.0,,0,,,,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,5.0,5.0,V Kohli,Rashid Khan,GJ Maxwell,4.0,0.0,4.0,,0,,,,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,5.0,6.0,V Kohli,Rashid Khan,GJ Maxwell,0.0,0.0,0.0,,0,,,,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,6.0,1.0,V Kohli,Rashid Khan,GJ Maxwell,0.0,0.0,0.0,,0,,,,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,6.0,2.0,V Kohli,Rashid Khan,GJ Maxwell,0.0,0.0,0.0,,0,,,,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,6.0,3.0,V Kohli,Rashid Khan,GJ Maxwell,0.0,0.0,0.0,,0,,,,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,6.0,4.0,V Kohli,Rashid Khan,GJ Maxwell,0.0,0.0,0.0,,0,,,,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,6.0,5.0,V Kohli,Rashid Khan,GJ Maxwell,0.0,0.0,0.0,,0,,,,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,6.0,6.0,V Kohli,Rashid Khan,GJ Maxwell,0.0,0.0,0.0,,0,,,,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,7.0,1.0,V Kohli,Rashid Khan,GJ Maxwell,0.0,0.0,0.0,,0,,,,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,7.0,2.0,V Kohli,Rashid Khan,GJ Maxwell,0.0,0.0,0.0,,0,,,,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,7.0,3.0,V Kohli,Rashid Khan,GJ Maxwell,0.0,0.0,0.0,,1,V Kohli,bowled,,0
+1304068,2,Gujarat Titans,Royal Challengers Bangalore,15.0,1.0,Rashid Khan,Mohammed Siraj,R Tewatia,4.0,0.0,4.0,,0,,,,0
+1304068,2,Gujarat Titans,Royal Challengers Bangalore,15.0,2.0,Rashid Khan,Mohammed Siraj,R Tewatia,1.0,0.0,1.0,,0,,,,0
+1304068,2,Gujarat Titans,Royal Challengers Bangalore,15.0,3.0,Rashid Khan,Mohammed Siraj,R Tewatia,6.0,0.0,6.0,,0,,,,0
+1304068,2,Gujarat Titans,Royal Challengers Bangalore,15.0,4.0,Rashid Khan,Mohammed Siraj,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304068,2,Gujarat Titans,Royal Challengers Bangalore,15.0,5.0,Rashid Khan,Mohammed Siraj,R Tewatia,5.0,0.0,5.0,,0,,,,0
+1304068,2,Gujarat Titans,Royal Challengers Bangalore,15.0,6.0,Rashid Khan,Mohammed Siraj,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304068,2,Gujarat Titans,Royal Challengers Bangalore,16.0,1.0,Rashid Khan,Mohammed Siraj,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304068,2,Gujarat Titans,Royal Challengers Bangalore,16.0,2.0,Rashid Khan,Mohammed Siraj,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304068,2,Gujarat Titans,Royal Challengers Bangalore,16.0,3.0,Rashid Khan,Mohammed Siraj,R Tewatia,6.0,0.0,6.0,,0,,,,0
+1304068,2,Gujarat Titans,Royal Challengers Bangalore,16.0,4.0,Rashid Khan,Mohammed Siraj,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304068,2,Gujarat Titans,Royal Challengers Bangalore,16.0,5.0,Rashid Khan,Mohammed Siraj,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304068,2,Gujarat Titans,Royal Challengers Bangalore,16.0,6.0,Rashid Khan,Mohammed Siraj,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304068,2,Gujarat Titans,Royal Challengers Bangalore,17.0,1.0,Rashid Khan,Mohammed Siraj,R Tewatia,4.0,0.0,4.0,,0,,,,0
+1304068,2,Gujarat Titans,Royal Challengers Bangalore,17.0,2.0,Rashid Khan,Mohammed Siraj,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304068,2,Gujarat Titans,Royal Challengers Bangalore,17.0,3.0,Rashid Khan,Mohammed Siraj,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1304068,1,Royal Challengers Bangalore,Gujarat Titans,19.0,6.0,KD Karthik,Rashid Khan,GJ Maxwell,0.0,1.0,1.0,wides,1,KD Karthik,stumped,WP Saha,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,1.0,1.0,RG Sharma,Mohammed Siraj,SA Yadav,4.0,0.0,4.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,1.0,2.0,RG Sharma,Mohammed Siraj,SA Yadav,2.0,0.0,2.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,1.0,3.0,RG Sharma,Mohammed Siraj,SA Yadav,6.0,0.0,6.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,1.0,4.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,1.0,5.0,RG Sharma,Mohammed Siraj,SA Yadav,5.0,0.0,5.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,1.0,6.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,2.0,1.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,2.0,2.0,RG Sharma,Mohammed Siraj,SA Yadav,1.0,0.0,1.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,2.0,3.0,RG Sharma,Mohammed Siraj,SA Yadav,6.0,0.0,6.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,2.0,4.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,2.0,5.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,2.0,6.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,3.0,1.0,RG Sharma,Mohammed Siraj,SA Yadav,4.0,0.0,4.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,3.0,2.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,3.0,3.0,RG Sharma,Mohammed Siraj,SA Yadav,6.0,0.0,6.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,3.0,4.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,3.0,5.0,RG Sharma,Mohammed Siraj,SA Yadav,4.0,0.0,4.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,3.0,6.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,4.0,1.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,4.0,2.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,4.0,3.0,RG Sharma,Mohammed Siraj,SA Yadav,6.0,0.0,6.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,4.0,4.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,4.0,5.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,4.0,6.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,5.0,1.0,RG Sharma,Mohammed Siraj,SA Yadav,4.0,0.0,4.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,5.0,2.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,5.0,3.0,RG Sharma,Mohammed Siraj,SA Yadav,6.0,0.0,6.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,5.0,4.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,5.0,5.0,RG Sharma,Mohammed Siraj,SA Yadav,4.0,0.0,4.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,5.0,6.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,6.0,1.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,6.0,2.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,6.0,3.0,RG Sharma,Mohammed Siraj,SA Yadav,6.0,0.0,6.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,6.0,4.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,6.0,5.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,6.0,6.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,7.0,1.0,RG Sharma,Mohammed Siraj,SA Yadav,4.0,0.0,4.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,7.0,2.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,7.0,3.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,7.0,4.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,7.0,5.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,7.0,6.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,8.0,1.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1359475,1,Mumbai Indians,Royal Challengers Bengaluru,8.0,2.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,1,RG Sharma,caught,V Kohli,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,1.0,1.0,V Kohli,JJ Bumrah,F du Plessis,0.0,1.0,1.0,byes,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,1.0,2.0,V Kohli,JJ Bumrah,F du Plessis,4.0,0.0,4.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,1.0,3.0,V Kohli,JJ Bumrah,F du Plessis,2.0,0.0,2.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,1.0,4.0,V Kohli,JJ Bumrah,F du Plessis,6.0,0.0,6.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,1.0,5.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,1.0,6.0,V Kohli,JJ Bumrah,F du Plessis,5.0,0.0,5.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,2.0,1.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,2.0,2.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,2.0,3.0,V Kohli,JJ Bumrah,F du Plessis,1.0,0.0,1.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,2.0,4.0,V Kohli,JJ Bumrah,F du Plessis,6.0,0.0,6.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,2.0,5.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,2.0,6.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,3.0,1.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,3.0,2.0,V Kohli,JJ Bumrah,F du Plessis,4.0,0.0,4.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,3.0,3.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,3.0,4.0,V Kohli,JJ Bumrah,F du Plessis,6.0,0.0,6.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,3.0,5.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,3.0,6.0,V Kohli,JJ Bumrah,F du Plessis,4.0,0.0,4.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,4.0,1.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,4.0,2.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,4.0,3.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,4.0,4.0,V Kohli,JJ Bumrah,F du Plessis,6.0,0.0,6.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,4.0,5.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,4.0,6.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,5.0,1.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,5.0,2.0,V Kohli,JJ Bumrah,F du Plessis,4.0,0.0,4.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,5.0,3.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,5.0,4.0,V Kohli,JJ Bumrah,F du Plessis,6.0,0.0,6.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,5.0,5.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,5.0,6.0,V Kohli,JJ Bumrah,F du Plessis,4.0,0.0,4.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,6.0,1.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,6.0,2.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,6.0,3.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,6.0,4.0,V Kohli,JJ Bumrah,F du Plessis,6.0,0.0,6.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,6.0,5.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,6.0,6.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,7.0,1.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,7.0,2.0,V Kohli,JJ Bumrah,F du Plessis,4.0,0.0,4.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,7.0,3.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,7.0,4.0,V Kohli,JJ Bumrah,F du Plessis,6.0,0.0,6.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,7.0,5.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,7.0,6.0,V Kohli,JJ Bumrah,F du Plessis,4.0,0.0,4.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,8.0,1.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,8.0,2.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,8.0,3.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,8.0,4.0,V Kohli,JJ Bumrah,F du Plessis,4.0,0.0,4.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,8.0,5.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,8.0,6.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,9.0,1.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,9.0,2.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,9.0,3.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,9.0,4.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,9.0,5.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,9.0,6.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,1.0,1.0,RD Gaikwad,JJ Bumrah,DP Conway,4.0,0.0,4.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,1.0,2.0,RD Gaikwad,JJ Bumrah,DP Conway,2.0,0.0,2.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,1.0,3.0,RD Gaikwad,JJ Bumrah,DP Conway,6.0,0.0,6.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,1.0,4.0,RD Gaikwad,JJ Bumrah,DP Conway,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,1.0,5.0,RD Gaikwad,JJ Bumrah,DP Conway,5.0,0.0,5.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,1.0,6.0,RD Gaikwad,JJ Bumrah,DP Conway,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,2.0,1.0,RD Gaikwad,JJ Bumrah,DP Conway,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,2.0,2.0,RD Gaikwad,JJ Bumrah,DP Conway,1.0,0.0,1.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,2.0,3.0,RD Gaikwad,JJ Bumrah,DP Conway,4.0,0.0,4.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,2.0,4.0,RD Gaikwad,JJ Bumrah,DP Conway,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,2.0,5.0,RD Gaikwad,JJ Bumrah,DP Conway,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,2.0,6.0,RD Gaikwad,JJ Bumrah,DP Conway,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,3.0,1.0,RD Gaikwad,JJ Bumrah,DP Conway,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,3.0,2.0,RD Gaikwad,JJ Bumrah,DP Conway,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,3.0,3.0,RD Gaikwad,JJ Bumrah,DP Conway,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,3.0,4.0,RD Gaikwad,JJ Bumrah,DP Conway,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,3.0,5.0,RD Gaikwad,JJ Bumrah,DP Conway,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,3.0,6.0,RD Gaikwad,JJ Bumrah,DP Conway,0.0,0.0,0.0,,1,RD Gaikwad,bowled,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,12.0,1.0,RA Jadeja,JJ Bumrah,MS Dhoni,4.0,0.0,4.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,12.0,2.0,RA Jadeja,JJ Bumrah,MS Dhoni,2.0,0.0,2.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,12.0,3.0,RA Jadeja,JJ Bumrah,MS Dhoni,6.0,0.0,6.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,12.0,4.0,RA Jadeja,JJ Bumrah,MS Dhoni,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,12.0,5.0,RA Jadeja,JJ Bumrah,MS Dhoni,5.0,0.0,5.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,12.0,6.0,RA Jadeja,JJ Bumrah,MS Dhoni,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,13.0,1.0,RA Jadeja,JJ Bumrah,MS Dhoni,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,13.0,2.0,RA Jadeja,JJ Bumrah,MS Dhoni,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,13.0,3.0,RA Jadeja,JJ Bumrah,MS Dhoni,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,13.0,4.0,RA Jadeja,JJ Bumrah,MS Dhoni,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,13.0,5.0,RA Jadeja,JJ Bumrah,MS Dhoni,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,13.0,6.0,RA Jadeja,JJ Bumrah,MS Dhoni,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,14.0,1.0,RA Jadeja,JJ Bumrah,MS Dhoni,0.0,0.0,0.0,,1,RA Jadeja,caught,SA Yadav,0
+1359486,1,Chennai Super Kings,Mumbai Indians,16.0,1.0,MS Dhoni,JJ Bumrah,S Dube,4.0,0.0,4.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,16.0,2.0,MS Dhoni,JJ Bumrah,S Dube,2.0,0.0,2.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,16.0,3.0,MS Dhoni,JJ Bumrah,S Dube,6.0,0.0,6.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,16.0,4.0,MS Dhoni,JJ Bumrah,S Dube,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,16.0,5.0,MS Dhoni,JJ Bumrah,S Dube,5.0,0.0,5.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,16.0,6.0,MS Dhoni,JJ Bumrah,S Dube,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,17.0,1.0,MS Dhoni,JJ Bumrah,S Dube,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,17.0,2.0,MS Dhoni,JJ Bumrah,S Dube,1.0,0.0,1.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,17.0,3.0,MS Dhoni,JJ Bumrah,S Dube,6.0,0.0,6.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,17.0,4.0,MS Dhoni,JJ Bumrah,S Dube,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,17.0,5.0,MS Dhoni,JJ Bumrah,S Dube,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,17.0,6.0,MS Dhoni,JJ Bumrah,S Dube,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,18.0,1.0,MS Dhoni,JJ Bumrah,S Dube,4.0,0.0,4.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,18.0,2.0,MS Dhoni,JJ Bumrah,S Dube,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,18.0,3.0,MS Dhoni,JJ Bumrah,S Dube,6.0,0.0,6.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,18.0,4.0,MS Dhoni,JJ Bumrah,S Dube,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,18.0,5.0,MS Dhoni,JJ Bumrah,S Dube,0.0,0.0,0.0,,0,,,,0
+1359486,1,Chennai Super Kings,Mumbai Indians,18.0,6.0,MS Dhoni,JJ Bumrah,S Dube,0.0,0.0,0.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,1.0,1.0,RG Sharma,RA Jadeja,Ishan Kishan,4.0,0.0,4.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,1.0,2.0,RG Sharma,RA Jadeja,Ishan Kishan,1.0,0.0,1.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,1.0,3.0,RG Sharma,RA Jadeja,Ishan Kishan,6.0,0.0,6.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,1.0,4.0,RG Sharma,RA Jadeja,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,1.0,5.0,RG Sharma,RA Jadeja,Ishan Kishan,5.0,0.0,5.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,1.0,6.0,RG Sharma,RA Jadeja,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,2.0,1.0,RG Sharma,RA Jadeja,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,2.0,2.0,RG Sharma,RA Jadeja,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,2.0,3.0,RG Sharma,RA Jadeja,Ishan Kishan,6.0,0.0,6.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,2.0,4.0,RG Sharma,RA Jadeja,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,2.0,5.0,RG Sharma,RA Jadeja,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,2.0,6.0,RG Sharma,RA Jadeja,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,3.0,1.0,RG Sharma,RA Jadeja,Ishan Kishan,4.0,0.0,4.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,3.0,2.0,RG Sharma,RA Jadeja,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,3.0,3.0,RG Sharma,RA Jadeja,Ishan Kishan,6.0,0.0,6.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,3.0,4.0,RG Sharma,RA Jadeja,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,3.0,5.0,RG Sharma,RA Jadeja,Ishan Kishan,4.0,0.0,4.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,3.0,6.0,RG Sharma,RA Jadeja,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,4.0,1.0,RG Sharma,RA Jadeja,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,4.0,2.0,RG Sharma,RA Jadeja,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,4.0,3.0,RG Sharma,RA Jadeja,Ishan Kishan,6.0,0.0,6.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,4.0,4.0,RG Sharma,RA Jadeja,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,4.0,5.0,RG Sharma,RA Jadeja,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,4.0,6.0,RG Sharma,RA Jadeja,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,5.0,1.0,RG Sharma,RA Jadeja,Ishan Kishan,4.0,0.0,4.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,5.0,2.0,RG Sharma,RA Jadeja,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,5.0,3.0,RG Sharma,RA Jadeja,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,5.0,4.0,RG Sharma,RA Jadeja,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,5.0,5.0,RG Sharma,RA Jadeja,Ishan Kishan,4.0,0.0,4.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,5.0,6.0,RG Sharma,RA Jadeja,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,6.0,1.0,RG Sharma,RA Jadeja,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,6.0,2.0,RG Sharma,RA Jadeja,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,6.0,3.0,RG Sharma,RA Jadeja,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,6.0,4.0,RG Sharma,RA Jadeja,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,6.0,5.0,RG Sharma,RA Jadeja,Ishan Kishan,0.0,0.0,0.0,,0,,,,0
+1359486,2,Mumbai Indians,Chennai Super Kings,6.0,6.0,RG Sharma,RA Jadeja,Ishan Kishan,0.0,0.0,0.0,,1,RG Sharma,caught,MS Dhoni,0
+1359501,1,Delhi Daredevils,Gujarat Titans,2.0,1.0,DA Warner,Rashid Khan,PP Shaw,4.0,0.0,4.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,2.0,2.0,DA Warner,Rashid Khan,PP Shaw,2.0,0.0,2.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,2.0,3.0,DA Warner,Rashid Khan,PP Shaw,6.0,0.0,6.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,2.0,4.0,DA Warner,Rashid Khan,PP Shaw,0.0,0.0,0.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,2.0,5.0,DA Warner,Rashid Khan,PP Shaw,5.0,0.0,5.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,2.0,6.0,DA Warner,Rashid Khan,PP Shaw,0.0,0.0,0.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,3.0,1.0,DA Warner,Rashid Khan,PP Shaw,0.0,0.0,0.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,3.0,2.0,DA Warner,Rashid Khan,PP Shaw,0.0,0.0,0.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,3.0,3.0,DA Warner,Rashid Khan,PP Shaw,4.0,0.0,4.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,3.0,4.0,DA Warner,Rashid Khan,PP Shaw,0.0,0.0,0.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,3.0,5.0,DA Warner,Rashid Khan,PP Shaw,0.0,0.0,0.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,3.0,6.0,DA Warner,Rashid Khan,PP Shaw,0.0,0.0,0.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,4.0,1.0,DA Warner,Rashid Khan,PP Shaw,0.0,0.0,0.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,4.0,2.0,DA Warner,Rashid Khan,PP Shaw,0.0,0.0,0.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,4.0,3.0,DA Warner,Rashid Khan,PP Shaw,0.0,0.0,0.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,4.0,4.0,DA Warner,Rashid Khan,PP Shaw,0.0,0.0,0.0,,1,DA Warner,lbw,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,9.0,1.0,RR Pant,Rashid Khan,AR Patel,4.0,0.0,4.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,9.0,2.0,RR Pant,Rashid Khan,AR Patel,2.0,0.0,2.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,9.0,3.0,RR Pant,Rashid Khan,AR Patel,6.0,0.0,6.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,9.0,4.0,RR Pant,Rashid Khan,AR Patel,0.0,0.0,0.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,9.0,5.0,RR Pant,Rashid Khan,AR Patel,5.0,0.0,5.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,9.0,6.0,RR Pant,Rashid Khan,AR Patel,0.0,0.0,0.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,10.0,1.0,RR Pant,Rashid Khan,AR Patel,0.0,0.0,0.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,10.0,2.0,RR Pant,Rashid Khan,AR Patel,1.0,0.0,1.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,10.0,3.0,RR Pant,Rashid Khan,AR Patel,4.0,0.0,4.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,10.0,4.0,RR Pant,Rashid Khan,AR Patel,0.0,0.0,0.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,10.0,5.0,RR Pant,Rashid Khan,AR Patel,0.0,0.0,0.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,10.0,6.0,RR Pant,Rashid Khan,AR Patel,0.0,0.0,0.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,11.0,1.0,RR Pant,Rashid Khan,AR Patel,0.0,0.0,0.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,11.0,2.0,RR Pant,Rashid Khan,AR Patel,0.0,0.0,0.0,,0,,,,0
+1359501,1,Delhi Daredevils,Gujarat Titans,11.0,3.0,RR Pant,Rashid Khan,AR Patel,0.0,0.0,0.0,,1,RR Pant,bowled,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,1.0,1.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,4.0,0.0,4.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,1.0,2.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,2.0,0.0,2.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,1.0,3.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,6.0,0.0,6.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,1.0,4.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,1.0,5.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,5.0,0.0,5.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,1.0,6.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,2.0,1.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,2.0,2.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,1.0,0.0,1.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,2.0,3.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,6.0,0.0,6.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,2.0,4.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,2.0,5.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,2.0,6.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,3.0,1.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,4.0,0.0,4.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,3.0,2.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,3.0,3.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,6.0,0.0,6.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,3.0,4.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,3.0,5.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,4.0,0.0,4.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,3.0,6.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,4.0,1.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,4.0,2.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,4.0,3.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,6.0,0.0,6.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,4.0,4.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,4.0,5.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,4.0,6.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,5.0,1.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,4.0,0.0,4.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,5.0,2.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,5.0,3.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,6.0,0.0,6.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,5.0,4.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,5.0,5.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,4.0,0.0,4.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,5.0,6.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,6.0,1.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,6.0,2.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,6.0,3.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,6.0,0.0,6.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,6.0,4.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,6.0,5.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,6.0,6.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,7.0,1.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,4.0,0.0,4.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,7.0,2.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,7.0,3.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,6.0,0.0,6.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,7.0,4.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,7.0,5.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,4.0,0.0,4.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,7.0,6.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,8.0,1.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,8.0,2.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,8.0,3.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,4.0,0.0,4.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,8.0,4.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,8.0,5.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,8.0,6.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,9.0,1.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,0,,,,0
+1359501,2,Gujarat Titans,Delhi Daredevils,9.0,2.0,Shubman Gill,Kuldeep Yadav,B Sai Sudharsan,0.0,0.0,0.0,,1,Shubman Gill,caught,DA Warner,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,1.0,1.0,V Kohli,JJ Bumrah,F du Plessis,4.0,0.0,4.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,1.0,2.0,V Kohli,JJ Bumrah,F du Plessis,2.0,0.0,2.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,1.0,3.0,V Kohli,JJ Bumrah,F du Plessis,6.0,0.0,6.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,1.0,4.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,1.0,5.0,V Kohli,JJ Bumrah,F du Plessis,5.0,0.0,5.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,1.0,6.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,2.0,1.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,2.0,2.0,V Kohli,JJ Bumrah,F du Plessis,1.0,0.0,1.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,2.0,3.0,V Kohli,JJ Bumrah,F du Plessis,6.0,0.0,6.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,2.0,4.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,2.0,5.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,2.0,6.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,3.0,1.0,V Kohli,JJ Bumrah,F du Plessis,4.0,0.0,4.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,3.0,2.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,3.0,3.0,V Kohli,JJ Bumrah,F du Plessis,6.0,0.0,6.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,3.0,4.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,3.0,5.0,V Kohli,JJ Bumrah,F du Plessis,4.0,0.0,4.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,3.0,6.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,4.0,1.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,4.0,2.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,4.0,3.0,V Kohli,JJ Bumrah,F du Plessis,6.0,0.0,6.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,4.0,4.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,4.0,5.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,4.0,6.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,5.0,1.0,V Kohli,JJ Bumrah,F du Plessis,4.0,0.0,4.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,5.0,2.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,5.0,3.0,V Kohli,JJ Bumrah,F du Plessis,6.0,0.0,6.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,5.0,4.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,5.0,5.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,5.0,6.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,6.0,1.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,6.0,2.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,6.0,3.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,6.0,4.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,6.0,5.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,6.0,6.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,7.0,1.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,7.0,2.0,V Kohli,JJ Bumrah,F du Plessis,0.0,0.0,0.0,,1,V Kohli,caught,Ishan Kishan,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,8.0,1.0,F du Plessis,JJ Bumrah,RM Patidar,4.0,0.0,4.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,8.0,2.0,F du Plessis,JJ Bumrah,RM Patidar,2.0,0.0,2.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,8.0,3.0,F du Plessis,JJ Bumrah,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,8.0,4.0,F du Plessis,JJ Bumrah,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,8.0,5.0,F du Plessis,JJ Bumrah,RM Patidar,6.0,0.0,6.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,8.0,6.0,F du Plessis,JJ Bumrah,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,9.0,1.0,F du Plessis,JJ Bumrah,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,9.0,2.0,F du Plessis,JJ Bumrah,RM Patidar,1.0,0.0,1.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,9.0,3.0,F du Plessis,JJ Bumrah,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,9.0,4.0,F du Plessis,JJ Bumrah,RM Patidar,0.0,0.0,0.0,,1,F du Plessis,bowled,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,12.0,1.0,GJ Maxwell,JJ Bumrah,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,12.0,2.0,GJ Maxwell,JJ Bumrah,RM Patidar,3.0,0.0,3.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,12.0,3.0,GJ Maxwell,JJ Bumrah,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,12.0,4.0,GJ Maxwell,JJ Bumrah,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,12.0,5.0,GJ Maxwell,JJ Bumrah,RM Patidar,1.0,0.0,1.0,,0,,,,0
+1422119,1,Royal Challengers Bengaluru,Mumbai Indians,12.0,6.0,GJ Maxwell,JJ Bumrah,RM Patidar,0.0,0.0,0.0,,1,GJ Maxwell,lbw,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,1.0,1.0,RG Sharma,Mohammed Siraj,SA Yadav,4.0,0.0,4.0,,0,,,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,1.0,2.0,RG Sharma,Mohammed Siraj,SA Yadav,2.0,0.0,2.0,,0,,,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,1.0,3.0,RG Sharma,Mohammed Siraj,SA Yadav,6.0,0.0,6.0,,0,,,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,1.0,4.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,1.0,5.0,RG Sharma,Mohammed Siraj,SA Yadav,5.0,0.0,5.0,,0,,,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,1.0,6.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,2.0,1.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,2.0,2.0,RG Sharma,Mohammed Siraj,SA Yadav,1.0,0.0,1.0,,0,,,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,2.0,3.0,RG Sharma,Mohammed Siraj,SA Yadav,6.0,0.0,6.0,,0,,,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,2.0,4.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,2.0,5.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,2.0,6.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,3.0,1.0,RG Sharma,Mohammed Siraj,SA Yadav,4.0,0.0,4.0,,0,,,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,3.0,2.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,3.0,3.0,RG Sharma,Mohammed Siraj,SA Yadav,6.0,0.0,6.0,,0,,,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,3.0,4.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,3.0,5.0,RG Sharma,Mohammed Siraj,SA Yadav,4.0,0.0,4.0,,0,,,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,3.0,6.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,4.0,1.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,4.0,2.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,4.0,3.0,RG Sharma,Mohammed Siraj,SA Yadav,6.0,0.0,6.0,,0,,,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,4.0,4.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,4.0,5.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,4.0,6.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,5.0,1.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,5.0,2.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,5.0,3.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1422119,2,Mumbai Indians,Royal Challengers Bengaluru,5.0,4.0,RG Sharma,Mohammed Siraj,SA Yadav,0.0,0.0,0.0,,0,,,,0
+1422130,1,Gujarat Titans,Royal Challengers Bengaluru,17.0,1.0,Rashid Khan,Mohammed Siraj,R Tewatia,4.0,0.0,4.0,,0,,,,0
+1422130,1,Gujarat Titans,Royal Challengers Bengaluru,17.0,2.0,Rashid Khan,Mohammed Siraj,R Tewatia,2.0,0.0,2.0,,0,,,,0
+1422130,1,Gujarat Titans,Royal Challengers Bengaluru,17.0,3.0,Rashid Khan,Mohammed Siraj,R Tewatia,6.0,0.0,6.0,,0,,,,0
+1422130,1,Gujarat Titans,Royal Challengers Bengaluru,17.0,4.0,Rashid Khan,Mohammed Siraj,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1422130,1,Gujarat Titans,Royal Challengers Bengaluru,17.0,5.0,Rashid Khan,Mohammed Siraj,R Tewatia,5.0,0.0,5.0,,0,,,,0
+1422130,1,Gujarat Titans,Royal Challengers Bengaluru,17.0,6.0,Rashid Khan,Mohammed Siraj,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1422130,1,Gujarat Titans,Royal Challengers Bengaluru,18.0,1.0,Rashid Khan,Mohammed Siraj,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1422130,1,Gujarat Titans,Royal Challengers Bengaluru,18.0,2.0,Rashid Khan,Mohammed Siraj,R Tewatia,1.0,0.0,1.0,,0,,,,0
+1422130,1,Gujarat Titans,Royal Challengers Bengaluru,18.0,3.0,Rashid Khan,Mohammed Siraj,R Tewatia,6.0,0.0,6.0,,0,,,,0
+1422130,1,Gujarat Titans,Royal Challengers Bengaluru,18.0,4.0,Rashid Khan,Mohammed Siraj,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1422130,1,Gujarat Titans,Royal Challengers Bengaluru,18.0,5.0,Rashid Khan,Mohammed Siraj,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1422130,1,Gujarat Titans,Royal Challengers Bengaluru,18.0,6.0,Rashid Khan,Mohammed Siraj,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1422130,1,Gujarat Titans,Royal Challengers Bengaluru,19.0,1.0,Rashid Khan,Mohammed Siraj,R Tewatia,0.0,0.0,0.0,,0,,,,0
+1422130,1,Gujarat Titans,Royal Challengers Bengaluru,19.0,2.0,Rashid Khan,Mohammed Siraj,R Tewatia,0.0,0.0,0.0,,1,Rashid Khan,caught,V Kohli,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,1.0,1.0,F du Plessis,Rashid Khan,V Kohli,4.0,0.0,4.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,1.0,2.0,F du Plessis,Rashid Khan,V Kohli,2.0,0.0,2.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,1.0,3.0,F du Plessis,Rashid Khan,V Kohli,6.0,0.0,6.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,1.0,4.0,F du Plessis,Rashid Khan,V Kohli,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,1.0,5.0,F du Plessis,Rashid Khan,V Kohli,1.0,0.0,1.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,1.0,6.0,F du Plessis,Rashid Khan,V Kohli,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,2.0,1.0,F du Plessis,Rashid Khan,V Kohli,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,2.0,2.0,F du Plessis,Rashid Khan,V Kohli,1.0,0.0,1.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,2.0,3.0,F du Plessis,Rashid Khan,V Kohli,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,2.0,4.0,F du Plessis,Rashid Khan,V Kohli,0.0,0.0,0.0,,1,F du Plessis,bowled,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,3.0,1.0,V Kohli,Rashid Khan,RM Patidar,4.0,0.0,4.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,3.0,2.0,V Kohli,Rashid Khan,RM Patidar,2.0,0.0,2.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,3.0,3.0,V Kohli,Rashid Khan,RM Patidar,6.0,0.0,6.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,3.0,4.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,3.0,5.0,V Kohli,Rashid Khan,RM Patidar,5.0,0.0,5.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,3.0,6.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,4.0,1.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,4.0,2.0,V Kohli,Rashid Khan,RM Patidar,1.0,0.0,1.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,4.0,3.0,V Kohli,Rashid Khan,RM Patidar,6.0,0.0,6.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,4.0,4.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,4.0,5.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,4.0,6.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,5.0,1.0,V Kohli,Rashid Khan,RM Patidar,4.0,0.0,4.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,5.0,2.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,5.0,3.0,V Kohli,Rashid Khan,RM Patidar,6.0,0.0,6.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,5.0,4.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,5.0,5.0,V Kohli,Rashid Khan,RM Patidar,4.0,0.0,4.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,5.0,6.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,6.0,1.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,6.0,2.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,6.0,3.0,V Kohli,Rashid Khan,RM Patidar,6.0,0.0,6.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,6.0,4.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,6.0,5.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,6.0,6.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,7.0,1.0,V Kohli,Rashid Khan,RM Patidar,4.0,0.0,4.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,7.0,2.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,7.0,3.0,V Kohli,Rashid Khan,RM Patidar,6.0,0.0,6.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,7.0,4.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,7.0,5.0,V Kohli,Rashid Khan,RM Patidar,4.0,0.0,4.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,7.0,6.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,8.0,1.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,8.0,2.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,8.0,3.0,V Kohli,Rashid Khan,RM Patidar,6.0,0.0,6.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,8.0,4.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,8.0,5.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,8.0,6.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,9.0,1.0,V Kohli,Rashid Khan,RM Patidar,4.0,0.0,4.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,9.0,2.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,9.0,3.0,V Kohli,Rashid Khan,RM Patidar,6.0,0.0,6.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,9.0,4.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,9.0,5.0,V Kohli,Rashid Khan,RM Patidar,4.0,0.0,4.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,9.0,6.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,10.0,1.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,10.0,2.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,10.0,3.0,V Kohli,Rashid Khan,RM Patidar,6.0,0.0,6.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,10.0,4.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,10.0,5.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,10.0,6.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,11.0,1.0,V Kohli,Rashid Khan,RM Patidar,4.0,0.0,4.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,11.0,2.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,11.0,3.0,V Kohli,Rashid Khan,RM Patidar,6.0,0.0,6.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,11.0,4.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,11.0,5.0,V Kohli,Rashid Khan,RM Patidar,4.0,0.0,4.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,11.0,6.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,12.0,1.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,12.0,2.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,12.0,3.0,V Kohli,Rashid Khan,RM Patidar,4.0,0.0,4.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,12.0,4.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,12.0,5.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422130,2,Royal Challengers Bengaluru,Gujarat Titans,12.0,6.0,V Kohli,Rashid Khan,RM Patidar,0.0,0.0,0.0,,0,,,,0
+1422141,1,Chennai Super Kings,Kings XI Punjab,18.0,1.0,MS Dhoni,Arshdeep Singh,RA Jadeja,4.0,0.0,4.0,,0,,,,0
+1422141,1,Chennai Super Kings,Kings XI Punjab,18.0,2.0,MS Dhoni,Arshdeep Singh,RA Jadeja,2.0,0.0,2.0,,0,,,,0
+1422141,1,Chennai Super Kings,Kings XI Punjab,18.0,3.0,MS Dhoni,Arshdeep Singh,RA Jadeja,6.0,0.0,6.0,,0,,,,0
+1422141,1,Chennai Super Kings,Kings XI Punjab,18.0,4.0,MS Dhoni,Arshdeep Singh,RA Jadeja,0.0,0.0,0.0,,0,,,,0
+1422141,1,Chennai Super Kings,Kings XI Punjab,18.0,5.0,MS Dhoni,Arshdeep Singh,RA Jadeja,5.0,0.0,5.0,,0,,,,0
+1422141,1,Chennai Super Kings,Kings XI Punjab,18.0,6.0,MS Dhoni,Arshdeep Singh,RA Jadeja,0.0,0.0,0.0,,0,,,,0
+1422141,1,Chennai Super Kings,Kings XI Punjab,19.0,1.0,MS Dhoni,Arshdeep Singh,RA Jadeja,0.0,0.0,0.0,,0,,,,0
+1422141,1,Chennai Super Kings,Kings XI Punjab,19.0,2.0,MS Dhoni,Arshdeep Singh,RA Jadeja,1.0,0.0,1.0,,0,,,,0
+1422141,1,Chennai Super Kings,Kings XI Punjab,19.0,3.0,MS Dhoni,Arshdeep Singh,RA Jadeja,6.0,0.0,6.0,,0,,,,0
+1422141,1,Chennai Super Kings,Kings XI Punjab,19.0,4.0,MS Dhoni,Arshdeep Singh,RA Jadeja,0.0,0.0,0.0,,0,,,,0
+1422141,1,Chennai Super Kings,Kings XI Punjab,19.0,5.0,MS Dhoni,Arshdeep Singh,RA Jadeja,0.0,0.0,0.0,,0,,,,0
+1422141,1,Chennai Super Kings,Kings XI Punjab,19.0,6.0,MS Dhoni,Arshdeep Singh,RA Jadeja,0.0,0.0,0.0,,0,,,,0
+1422141,1,Chennai Super Kings,Kings XI Punjab,20.0,1.0,MS Dhoni,Arshdeep Singh,RA Jadeja,4.0,0.0,4.0,,0,,,,0
+1422141,1,Chennai Super Kings,Kings XI Punjab,20.0,2.0,MS Dhoni,Arshdeep Singh,RA Jadeja,0.0,0.0,0.0,,0,,,,0
+1422141,1,Chennai Super Kings,Kings XI Punjab,20.0,3.0,MS Dhoni,Arshdeep Singh,RA Jadeja,0.0,0.0,0.0,,0,,,,0
+1422141,1,Chennai Super Kings,Kings XI Punjab,20.0,4.0,MS Dhoni,Arshdeep Singh,RA Jadeja,0.0,0.0,0.0,,1,MS Dhoni,caught,S Dhawan,0
+1304047,3,Royal Challengers Bangalore,Mumbai Indians,1.0,1.0,V Kohli,JJ Bumrah,F du Plessis,6.0,0.0,6.0,,0,,,,1
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,1.0,1.0,V Kohli,JJ Bumrah,F du Plessis,0.0,1.0,1.0,wides,0,,,,0
+1304047,1,Royal Challengers Bangalore,Mumbai Indians,10.0,3.0,V Kohli,JJ Bumrah,F du Plessis,-4.0,0.0,-4.0,,0,,,,0
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,,,V Kohli,JJ Bumrah,F du Plessis,,,,,0,,,,0

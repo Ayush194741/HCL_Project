@@ -1,0 +1,51 @@
+{
+  "name": "IPL Cricket Analytics Theme",
+  "dataColors": [
+    "#1D4ED8",
+    "#D97706",
+    "#047857",
+    "#7C3AED",
+    "#DC2626",
+    "#0891B2",
+    "#4F46E5",
+    "#65A30D"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#0F172A",
+  "tableAccent": "#1F4E78",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#E2E8F0" } },
+            "radius": 8
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": { "solid": { "color": "#1F4E78" } },
+            "fontSize": 24
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": { "solid": { "color": "#64748B" } },
+            "fontSize": 11
+          }
+        ]
+      }
+    }
+  }
+}

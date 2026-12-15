@@ -1,0 +1,58 @@
+{
+  "python_vs_sql_batting_reconciled": true,
+  "python_vs_sql_bowling_reconciled": true,
+  "official_5_player_stats_reconciled": true,
+  "batting_mismatches": [],
+  "bowling_mismatches": [],
+  "reference_mismatches": [],
+  "featured_players_checked": [
+    {
+      "player": "V Kohli",
+      "discipline": "Batting",
+      "runs": 338,
+      "average": 169.0,
+      "strike_rate": 150.22,
+      "status": "MATCH"
+    },
+    {
+      "player": "RG Sharma",
+      "discipline": "Batting",
+      "runs": 214,
+      "average": 71.33,
+      "strike_rate": 148.61,
+      "status": "MATCH"
+    },
+    {
+      "player": "MS Dhoni",
+      "discipline": "Batting",
+      "runs": 104,
+      "average": 104.0,
+      "strike_rate": 179.31,
+      "status": "MATCH"
+    },
+    {
+      "player": "Rashid Khan",
+      "discipline": "Batting",
+      "runs": 50,
+      "average": 50.0,
+      "strike_rate": 172.41,
+      "status": "MATCH"
+    },
+    {
+      "player": "JJ Bumrah",
+      "discipline": "Bowling",
+      "wickets": 6,
+      "economy_rate": 8.59,
+      "bowling_average": 55.33,
+      "status": "MATCH"
+    },
+    {
+      "player": "Rashid Khan",
+      "discipline": "Bowling",
+      "wickets": 6,
+      "economy_rate": 9.16,
+      "bowling_average": 48.33,
+      "status": "MATCH"
+    }
+  ]
+}

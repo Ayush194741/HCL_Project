@@ -1,0 +1,68 @@
+{
+  "dataset_mode": "sample_kaggle_schema",
+  "notes": "Hand-verified expected totals for the 5 featured players in the deterministic sample dataset (excluding Super Over deliveries and quarantined corrupt rows). When running with full Kaggle IPL CSVs, update or compare against official IPLT20.com career totals.",
+  "featured_players_batting": {
+    "V Kohli": {
+      "innings": 5,
+      "not_outs": 3,
+      "dismissals": 2,
+      "runs": 338,
+      "balls_faced": 225,
+      "batting_average": 169.0,
+      "strike_rate": 150.22,
+      "highest_score_display": "102*"
+    },
+    "RG Sharma": {
+      "innings": 4,
+      "not_outs": 1,
+      "dismissals": 3,
+      "runs": 214,
+      "balls_faced": 144,
+      "batting_average": 71.33,
+      "strike_rate": 148.61,
+      "highest_score_display": "68"
+    },
+    "MS Dhoni": {
+      "innings": 3,
+      "not_outs": 2,
+      "dismissals": 1,
+      "runs": 104,
+      "balls_faced": 58,
+      "batting_average": 104.0,
+      "strike_rate": 179.31,
+      "highest_score_display": "42*"
+    },
+    "Rashid Khan": {
+      "innings": 2,
+      "not_outs": 1,
+      "dismissals": 1,
+      "runs": 50,
+      "balls_faced": 29,
+      "batting_average": 50.0,
+      "strike_rate": 172.41,
+      "highest_score_display": "26*"
+    }
+  },
+  "featured_players_bowling": {
+    "JJ Bumrah": {
+      "innings": 4,
+      "balls_bowled": 232,
+      "overs": 38.4,
+      "runs_conceded": 332,
+      "wickets": 6,
+      "economy_rate": 8.59,
+      "bowling_average": 55.33,
+      "best_bowling": "3/71"
+    },
+    "Rashid Khan": {
+      "innings": 4,
+      "balls_bowled": 190,
+      "overs": 31.4,
+      "runs_conceded": 290,
+      "wickets": 6,
+      "economy_rate": 9.16,
+      "bowling_average": 48.33,
+      "best_bowling": "2/37"
+    }
+  }
+}

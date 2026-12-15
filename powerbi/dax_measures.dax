@@ -1,0 +1,112 @@
+// =============================================================================
+// Question 21: IPL Player Performance Dashboard - Power BI DAX Measures
+// Model Tables: dim_season, dim_team, dim_player, dim_match, fact_delivery
+// =============================================================================
+
+// --- BATTING MEASURES ---
+Total Runs =
+CALCULATE(
+    SUM(fact_delivery[batsman_runs]),
+    fact_delivery[is_super_over] = 0
+)
+
+Legal Balls Faced =
+CALCULATE(
+    SUM(fact_delivery[is_legal_batter_ball]),
+    fact_delivery[is_super_over] = 0
+)
+
+Batting Dismissals =
+CALCULATE(
+    COUNTROWS(fact_delivery),
+    fact_delivery[is_super_over] = 0,
+    fact_delivery[is_wicket] = 1,
+    NOT(ISBLANK(fact_delivery[player_dismissed])),
+    LOWER(fact_delivery[dismissal_kind]) <> "retired hurt"
+)
+
+Batting Innings =
+CALCULATE(
+    DISTINCTCOUNT(fact_delivery[match_id]),
+    fact_delivery[is_super_over] = 0
+)
+
+Not Out Innings =
+MAX(0, [Batting Innings] - [Batting Dismissals])
+
+Batting Average =
+DIVIDE([Total Runs], [Batting Dismissals], BLANK())
+
+Batting Strike Rate =
+DIVIDE([Total Runs] * 100, [Legal Balls Faced], BLANK())
+
+Fours =
+CALCULATE(
+    COUNTROWS(fact_delivery),
+    fact_delivery[is_super_over] = 0,
+    fact_delivery[batsman_runs] = 4
+)
+
+Sixes =
+CALCULATE(
+    COUNTROWS(fact_delivery),
+    fact_delivery[is_super_over] = 0,
+    fact_delivery[batsman_runs] = 6
+)
+
+Batting Runs Rank (Tie-Aware) =
+IF(
+    HASONEVALUE(dim_player[player_name]),
+    RANKX(ALLSELECTED(dim_player[player_name]), [Total Runs], , DESC, SKIP),
+    BLANK()
+)
+
+Batting Runs Dense Rank =
+IF(
+    HASONEVALUE(dim_player[player_name]),
+    RANKX(ALLSELECTED(dim_player[player_name]), [Total Runs], , DESC, DENSE),
+    BLANK()
+)
+
+// --- BOWLING MEASURES ---
+Legal Balls Bowled =
+CALCULATE(
+    SUM(fact_delivery[is_legal_bowler_ball]),
+    fact_delivery[is_super_over] = 0
+)
+
+Overs Bowled Decimal =
+DIVIDE([Legal Balls Bowled], 6, 0)
+
+Runs Conceded =
+CALCULATE(
+    SUM(fact_delivery[bowler_runs_conceded]),
+    fact_delivery[is_super_over] = 0
+)
+
+Wickets Taken =
+CALCULATE(
+    COUNTROWS(fact_delivery),
+    fact_delivery[is_super_over] = 0,
+    fact_delivery[is_wicket] = 1,
+    NOT(LOWER(fact_delivery[dismissal_kind]) IN {
+        "run out", "retired hurt", "retired out",
+        "obstructing the field", "hit the ball twice", "timed out"
+    })
+)
+
+Bowling Economy Rate =
+DIVIDE([Runs Conceded], [Overs Bowled Decimal], BLANK())
+
+Bowling Average =
+DIVIDE([Runs Conceded], [Wickets Taken], BLANK())
+
+Bowling Strike Rate =
+DIVIDE([Legal Balls Bowled], [Wickets Taken], BLANK())
+
+Wickets Rank (Tie-Aware) =
+IF(
+    HASONEVALUE(dim_player[player_name]),
+    RANKX(ALLSELECTED(dim_player[player_name]), [Wickets Taken], , DESC, SKIP),
+    BLANK()
+)

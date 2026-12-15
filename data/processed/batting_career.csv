@@ -1,0 +1,15 @@
+player_name,innings,runs,balls_faced,fours,sixes,dot_balls,dismissals,fifties,hundreds,highest_score,highest_score_display,not_outs,batting_average,strike_rate,boundary_pct,primary_team,rank_min,dense_rank
+V Kohli,5,338,225,31,30,150,2,3,1,102,102*,3,169.0,150.22,89.94,Royal Challengers Bengaluru,1,1
+RG Sharma,4,214,144,19,18,96,3,3,0,68,68,1,71.33,148.61,85.98,Mumbai Indians,2,2
+Shubman Gill,2,130,85,12,11,56,2,1,0,82,82,0,65.0,152.94,87.69,Gujarat Titans,3,3
+MS Dhoni,3,104,58,8,8,33,1,0,0,42,42*,2,104.0,179.31,76.92,Chennai Super Kings,4,4
+RD Gaikwad,2,74,56,7,5,38,2,1,0,52,52,0,37.0,132.14,78.38,Chennai Super Kings,5,5
+F du Plessis,3,67,50,6,5,32,3,0,0,40,40,0,22.33,134.0,80.6,Royal Challengers Bengaluru,6,6
+Rashid Khan,2,50,29,3,4,17,1,0,0,26,26*,1,50.0,172.41,72.0,Gujarat Titans,7,7
+Ishan Kishan,1,30,22,3,2,15,1,0,0,30,30,0,30.0,136.36,80.0,Mumbai Indians,8,8
+RR Pant,1,22,15,2,1,9,1,0,0,22,22,0,22.0,146.67,63.64,Delhi Capitals,9,9
+DA Warner,1,21,16,2,1,11,1,0,0,21,21,0,21.0,131.25,66.67,Delhi Capitals,10,10
+R Tewatia,1,18,10,1,1,5,0,0,0,18,18*,1,,180.0,55.56,Gujarat Titans,11,11
+RA Jadeja,1,17,13,1,1,9,1,0,0,17,17,0,17.0,130.77,58.82,Chennai Super Kings,12,12
+GJ Maxwell,1,4,6,0,0,4,1,0,0,4,4,0,4.0,66.67,0.0,Royal Challengers Bengaluru,13,13
+KD Karthik,1,0,0,0,0,0,1,0,0,0,0,0,0.0,,,Royal Challengers Bengaluru,14,14

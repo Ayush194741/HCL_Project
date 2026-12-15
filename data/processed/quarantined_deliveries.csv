@@ -1,0 +1,3 @@
+match_id,inning,batting_team,bowling_team,over,ball,batter,bowler,non_striker,batsman_runs,extra_runs,total_runs,extras_type,is_wicket,player_dismissed,dismissal_kind,fielder,is_super_over,quarantine_reason
+1359475,2,Royal Challengers Bengaluru,Mumbai Indians,,,V Kohli,JJ Bumrah,F du Plessis,,0.0,,none,0,,,,0,missing_ball_over_or_runs
+1304047,1,Royal Challengers Bengaluru,Mumbai Indians,10.0,3.0,V Kohli,JJ Bumrah,F du Plessis,-4.0,0.0,-4.0,none,0,,,,0,negative_runs

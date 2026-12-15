@@ -1,0 +1,10 @@
+match_id,season,match_date,city,venue,match_type,team1,team2,toss_winner,toss_decision,winner,result,result_margin,player_of_match
+1304047,2022,2022-04-02,Mumbai,"Wankhede Stadium, Mumbai",League,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians,field,Royal Challengers Bengaluru,runs,18,V Kohli
+1304055,2022,2022-04-09,Pune,"Maharashtra Cricket Association Stadium, Pune",League,Chennai Super Kings,Gujarat Titans,Chennai Super Kings,bat,Chennai Super Kings,runs,12,MS Dhoni
+1304068,2022,2022-05-15,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",League,Gujarat Titans,Royal Challengers Bengaluru,Gujarat Titans,field,Gujarat Titans,wickets,5,Rashid Khan
+1359475,2023,2023-04-02,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",League,Royal Challengers Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,wickets,8,V Kohli
+1359486,2023,2023-04-08,Chennai,"MA Chidambaram Stadium, Chennai",League,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,wickets,6,JJ Bumrah
+1359501,2023,2023-04-25,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",League,Gujarat Titans,Delhi Capitals,Delhi Capitals,bat,Gujarat Titans,wickets,7,Shubman Gill
+1422119,2024,2024-04-11,Mumbai,"Wankhede Stadium, Mumbai",League,Mumbai Indians,Royal Challengers Bengaluru,Mumbai Indians,field,Mumbai Indians,wickets,7,JJ Bumrah
+1422130,2024,2024-04-28,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",League,Gujarat Titans,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,wickets,9,V Kohli
+1422141,2024,2024-05-05,Chennai,"MA Chidambaram Stadium, Chennai",League,Chennai Super Kings,Punjab Kings,Punjab Kings,field,Chennai Super Kings,runs,24,MS Dhoni
